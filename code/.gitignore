@@ -1,0 +1,41 @@
+# Local working files (kept out of the repo for now)
+/model_A_params.json
+/s2s.ipynb
+/screen2sleep_modelA_outputs
+/docs
+/team
+# Datasets and pilot exports: never commit. Anchored to the repo root so the Kotlin data package is not ignored.
+/data/
+*.tsv.gz
+*.csv
+*.zip
+pilot_export*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+.idea/
+*.iml
+captures/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+keystore.properties

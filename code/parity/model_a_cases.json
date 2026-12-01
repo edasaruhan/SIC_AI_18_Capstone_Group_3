@@ -1,0 +1,4612 @@
+{
+  "schema_version": 1,
+  "model": "model_a",
+  "rel_tol": 1e-06,
+  "quantiles": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "cases": [
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.9996350006057471,
+        "hour_cos": 0.0270160242069066,
+        "log_use_today_min": 4.730537016078532,
+        "log_gap_prev_min": -0.08289930384763244,
+        "hist_log_n": 6.576077238060423,
+        "hist_app_mean_logD": 2.9771817149082125,
+        "hist_lm_logR": 1.5431849380470857,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.1702415034104874,
+        "q50": 3.2130799479184966,
+        "q75": 7.123111260550067
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.9926915010717572,
+        "hour_cos": 0.12067967393020891,
+        "log_use_today_min": 3.2569275109994247,
+        "log_gap_prev_min": -0.4029890341314819,
+        "hist_log_n": 5.531092880068324,
+        "hist_app_mean_logD": 3.633457233251172,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 59.0,
+        "exposure": 39.20157445469064
+      },
+      "expected": {
+        "q25": 1.3049472223934893,
+        "q50": 3.5829354378091214,
+        "q75": 7.943047847102441
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.16996128441329916,
+        "hour_cos": 0.9854507404231739,
+        "log_use_today_min": 5.753936613705313,
+        "log_gap_prev_min": 1.5126977567375282,
+        "hist_log_n": 6.022098049931068,
+        "hist_app_mean_logD": 4.344719191359196,
+        "hist_lm_logR": 0.5195964446139326,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.618128250577329,
+        "q50": 4.442822631002457,
+        "q75": 9.849340951513426
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.25771454050157755,
+        "hour_cos": 0.9662211007911495,
+        "log_use_today_min": 3.189447559587204,
+        "log_gap_prev_min": 1.55920515308571,
+        "hist_log_n": 7.657228325200712,
+        "hist_app_mean_logD": 3.9346203302087837,
+        "hist_lm_logR": 0.3073003475213756,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 14.0,
+        "exposure": 17.490474451973547
+      },
+      "expected": {
+        "q25": 1.2322485806311394,
+        "q50": 3.3833300167000897,
+        "q75": 7.5005404567433365
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.9686095318574284,
+        "hour_cos": -0.2485871573411093,
+        "log_use_today_min": 3.1772755645879354,
+        "log_gap_prev_min": 2.777112391579723,
+        "hist_log_n": 6.673207034418258,
+        "hist_app_mean_logD": 3.50447766888072,
+        "hist_lm_logR": 0.24160364518130312,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 8.0,
+        "exposure": 4.620304377222627
+      },
+      "expected": {
+        "q25": 0.8435377871121752,
+        "q50": 2.3160641125637436,
+        "q75": 5.134507272701444
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.752434767764075,
+        "hour_cos": -0.6586667748261047,
+        "log_use_today_min": 4.765216590681801,
+        "log_gap_prev_min": 2.525830600793044,
+        "hist_log_n": 7.199153161710235,
+        "hist_app_mean_logD": 3.4859205920374112,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 49.0,
+        "exposure": 44.89332890613006
+      },
+      "expected": {
+        "q25": 0.8900020633605343,
+        "q50": 2.443639005329943,
+        "q75": 5.41732941530486
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.9992882223494144,
+        "hour_cos": -0.0377233173746348,
+        "log_use_today_min": 5.06425977025261,
+        "log_gap_prev_min": 0.873153285729511,
+        "hist_log_n": 7.713639751456277,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.8591510583622891,
+        "is_weekend": 1,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.7979778813469138,
+        "q50": 2.1909723095326656,
+        "q75": 4.857189918257643
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.19732628324249654,
+        "hour_cos": -0.9803378692785982,
+        "log_use_today_min": 4.639782405869928,
+        "log_gap_prev_min": -0.6182662412780098,
+        "hist_log_n": 6.083910199120635,
+        "hist_app_mean_logD": 3.324825371720275,
+        "hist_lm_logR": 1.1513611520874578,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.8465418776762872,
+        "q50": 2.3243123101581284,
+        "q75": 5.152792790060533
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.14939425527693,
+        "hour_cos": -0.988777708329962,
+        "log_use_today_min": 1.7629465466210572,
+        "log_gap_prev_min": null,
+        "hist_log_n": 7.848034674495018,
+        "hist_app_mean_logD": 5.80535131395163,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 40.0,
+        "exposure": 37.56481778595046
+      },
+      "expected": {
+        "q25": 1.0527020114119274,
+        "q50": 2.890357002502139,
+        "q75": 6.407663315340253
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.31181082576930913,
+        "hour_cos": -0.9501442042832559,
+        "log_use_today_min": 4.761040714927245,
+        "log_gap_prev_min": 1.3418600503376987,
+        "hist_log_n": 7.2594072392980165,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.7149150002635564,
+        "q50": 1.9629102583684643,
+        "q75": 4.351596720738776
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.7722693743300247,
+        "hour_cos": -0.6352952175736192,
+        "log_use_today_min": 2.6410715072783324,
+        "log_gap_prev_min": 0.7794620699544459,
+        "hist_log_n": 4.74263983957539,
+        "hist_app_mean_logD": 4.710803789670267,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.2524233166089591,
+        "q50": 3.438722890253084,
+        "q75": 7.623341509862219
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.9539925633639649,
+        "hour_cos": 0.29983026706163524,
+        "log_use_today_min": 4.352835545336094,
+        "log_gap_prev_min": null,
+        "hist_log_n": 8.918055351707714,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 2.31622892867221,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 25.0,
+        "exposure": 29.975403856766608
+      },
+      "expected": {
+        "q25": 2.069842093815055,
+        "q50": 5.68307320122619,
+        "q75": 12.598865689728376
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.646774735138153,
+        "hour_cos": 0.7626810879961375,
+        "log_use_today_min": 2.1160129105976138,
+        "log_gap_prev_min": 1.3896798295979196,
+        "hist_log_n": 5.887542860861385,
+        "hist_app_mean_logD": 3.8690514182239215,
+        "hist_lm_logR": -0.4872058536336652,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 8.0,
+        "exposure": 3.172394582500699
+      },
+      "expected": {
+        "q25": 0.5682154774669114,
+        "q50": 1.5601239158114661,
+        "q75": 3.4586553751235862
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.9256669842265579,
+        "hour_cos": 0.3783393110858417,
+        "log_use_today_min": 4.63738620780945,
+        "log_gap_prev_min": 0.3745783106195877,
+        "hist_log_n": 4.087138986708148,
+        "hist_app_mean_logD": 3.4550495826143606,
+        "hist_lm_logR": 1.6010646871361476,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.725292796807354,
+        "q50": 4.737059550147767,
+        "q75": 10.50163792077847
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.8106256055612192,
+        "hour_cos": -0.5855647936893975,
+        "log_use_today_min": 2.9480888290744525,
+        "log_gap_prev_min": 0.2081202200437977,
+        "hist_log_n": 5.03861709492668,
+        "hist_app_mean_logD": 1.9341937069300883,
+        "hist_lm_logR": 1.6800300491883653,
+        "is_weekend": 0,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 32.0,
+        "exposure": 37.08120258525133
+      },
+      "expected": {
+        "q25": 0.654344963354978,
+        "q50": 1.7966058071347166,
+        "q75": 3.9829146062367333
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.47407817194936913,
+        "hour_cos": -0.8804827578556802,
+        "log_use_today_min": 2.3062559405335956,
+        "log_gap_prev_min": 1.4682331362107934,
+        "hist_log_n": 5.076046867518633,
+        "hist_app_mean_logD": 2.9336562589060824,
+        "hist_lm_logR": 0.04117684412252953,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 48.0,
+        "exposure": 145.6787263487013
+      },
+      "expected": {
+        "q25": 2.7040125309966174,
+        "q50": 7.424286710858516,
+        "q75": 16.458980519898965
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.7746115539719581,
+        "hour_cos": 0.6324373015984653,
+        "log_use_today_min": 4.998050314190868,
+        "log_gap_prev_min": 0.5113372563567607,
+        "hist_log_n": 6.74991155729843,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 2.31589066259534,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 2.0,
+        "exposure": 2.336222070638587
+      },
+      "expected": {
+        "q25": 2.0853874762159132,
+        "q50": 5.725755464954965,
+        "q75": 12.69348845614574
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.17288068745282445,
+        "hour_cos": 0.9849427739243731,
+        "log_use_today_min": 4.36142199094917,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.241422579639959,
+        "hist_app_mean_logD": 2.249581035564004,
+        "hist_lm_logR": 1.4051116465540252,
+        "is_weekend": 0,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 57.0,
+        "exposure": 150.1531120772333
+      },
+      "expected": {
+        "q25": 5.624891477296488,
+        "q50": 15.444013874270722,
+        "q75": 34.23799933990929
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.572984859212836,
+        "hour_cos": 0.8195659528755733,
+        "log_use_today_min": 3.207798739015921,
+        "log_gap_prev_min": 1.4169326031263045,
+        "hist_log_n": 6.143192398609452,
+        "hist_app_mean_logD": 3.0769806465224154,
+        "hist_lm_logR": 1.387135531291496,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 39.0,
+        "exposure": 61.07313150784301
+      },
+      "expected": {
+        "q25": 1.7115823860022192,
+        "q50": 4.699415486159848,
+        "q75": 10.41818439318762
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.4712720174177505,
+        "hour_cos": 0.8819879169234709,
+        "log_use_today_min": 5.992221605701477,
+        "log_gap_prev_min": -0.4777361311768211,
+        "hist_log_n": 7.6350679170236715,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.6909265698604474,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 52.0,
+        "exposure": 162.45883656050626
+      },
+      "expected": {
+        "q25": 3.992366435177809,
+        "q50": 10.961662614279236,
+        "q75": 24.30102694852202
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.8696785191945087,
+        "hour_cos": -0.49361855035203706,
+        "log_use_today_min": 3.4414897765108163,
+        "log_gap_prev_min": 0.4050465669058887,
+        "hist_log_n": 7.198631272295475,
+        "hist_app_mean_logD": 3.98010155103763,
+        "hist_lm_logR": 0.5098842088810951,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 55.0,
+        "exposure": 52.77320775895249
+      },
+      "expected": {
+        "q25": 1.3526280198022789,
+        "q50": 3.713850478515217,
+        "q75": 8.233274799355236
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.8736745463072877,
+        "hour_cos": 0.4865108294115919,
+        "log_use_today_min": 4.078906147628434,
+        "log_gap_prev_min": 2.978895163379981,
+        "hist_log_n": 7.161468293980249,
+        "hist_app_mean_logD": 5.027666459322551,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 10.0,
+        "exposure": 53.28958935638899
+      },
+      "expected": {
+        "q25": 3.422927528861062,
+        "q50": 9.398179584392892,
+        "q75": 20.8349247175218
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.9712921798701435,
+        "hour_cos": 0.23788968309513708,
+        "log_use_today_min": 4.398188334006308,
+        "log_gap_prev_min": -0.5081157241057817,
+        "hist_log_n": 7.307734888956328,
+        "hist_app_mean_logD": 4.337465386565688,
+        "hist_lm_logR": 0.9585303256694693,
+        "is_weekend": 0,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.6392480149217585,
+        "q50": 4.500810226829545,
+        "q75": 9.977894272160096
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.5358341745484582,
+        "hour_cos": 0.8443232422395894,
+        "log_use_today_min": 3.200128154342188,
+        "log_gap_prev_min": -1.7884222549463742,
+        "hist_log_n": 7.629504116730361,
+        "hist_app_mean_logD": 4.629038614590161,
+        "hist_lm_logR": 1.7045964817089243,
+        "is_weekend": 0,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.1652570485183695,
+        "q50": 3.1993943522371833,
+        "q75": 7.0927715172865815
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.6850536534744504,
+        "hour_cos": 0.7284926162023247,
+        "log_use_today_min": 4.670842802292911,
+        "log_gap_prev_min": -1.4466638522736932,
+        "hist_log_n": 3.380830785793621,
+        "hist_app_mean_logD": 3.3080428578978514,
+        "hist_lm_logR": 0.8040867673497014,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.6495966268393402,
+        "q50": 1.7835685111578594,
+        "q75": 3.9540120855135754
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.4331814382466335,
+        "hour_cos": 0.9013067411034814,
+        "log_use_today_min": 3.3163688274910217,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.100135755495647,
+        "hist_app_mean_logD": 4.4261108652171455,
+        "hist_lm_logR": -0.002587215774757623,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 9.0,
+        "exposure": 46.01382281957315
+      },
+      "expected": {
+        "q25": 2.0269095098552987,
+        "q50": 5.565195118598461,
+        "q75": 12.337540509107964
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.06389997580896278,
+        "hour_cos": 0.9979563082077361,
+        "log_use_today_min": 3.4806091144067617,
+        "log_gap_prev_min": 1.0919698475028465,
+        "hist_log_n": 3.2681342761120833,
+        "hist_app_mean_logD": 4.586787148177898,
+        "hist_lm_logR": 1.2788327544534752,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 28.0,
+        "exposure": 49.6907009019464
+      },
+      "expected": {
+        "q25": 1.9564199316330566,
+        "q50": 5.371655024811791,
+        "q75": 11.908479407683197
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.448707146315339,
+        "hour_cos": 0.8936788555435028,
+        "log_use_today_min": 5.872849370767965,
+        "log_gap_prev_min": 0.8927591495670824,
+        "hist_log_n": 6.724780013082669,
+        "hist_app_mean_logD": 3.562479283562957,
+        "hist_lm_logR": 1.3502341908150368,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 54.0,
+        "exposure": 42.73847349580462
+      },
+      "expected": {
+        "q25": 1.2188365295954653,
+        "q50": 3.346505145835748,
+        "q75": 7.41890300713925
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.7398090152575595,
+        "hour_cos": 0.6728169297391676,
+        "log_use_today_min": 2.6326069592976564,
+        "log_gap_prev_min": 2.67901295660599,
+        "hist_log_n": 6.661312594183874,
+        "hist_app_mean_logD": 4.454037626045425,
+        "hist_lm_logR": 1.153510338389938,
+        "is_weekend": 0,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 47.0,
+        "exposure": 112.67003350191463
+      },
+      "expected": {
+        "q25": 2.590093472616101,
+        "q50": 7.111504228694405,
+        "q75": 15.765569693862929
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.8844860902013842,
+        "hour_cos": 0.4665665614253434,
+        "log_use_today_min": 0.7824950195057738,
+        "log_gap_prev_min": -2.53438869401419,
+        "hist_log_n": 8.299221891551232,
+        "hist_app_mean_logD": 4.459253783889809,
+        "hist_lm_logR": 1.2205679793317863,
+        "is_weekend": 0,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 31.0,
+        "exposure": 50.167717094760285
+      },
+      "expected": {
+        "q25": 1.7700957977729876,
+        "q50": 4.860073153399501,
+        "q75": 10.77434809193089
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.48307575759397764,
+        "hour_cos": -0.8755785586827743,
+        "log_use_today_min": 6.20762146418042,
+        "log_gap_prev_min": 1.5815418176997107,
+        "hist_log_n": 8.52085404020335,
+        "hist_app_mean_logD": 3.5837402784224253,
+        "hist_lm_logR": 0.47024140607477016,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.009053120930991,
+        "q50": 2.770512188979068,
+        "q75": 6.141978067988181
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.9882545509849795,
+        "hour_cos": 0.1528166956110374,
+        "log_use_today_min": 7.472841952377047,
+        "log_gap_prev_min": 3.1447536153421796,
+        "hist_log_n": 6.984800279625087,
+        "hist_app_mean_logD": 3.1339419262878203,
+        "hist_lm_logR": -0.015539338677135195,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 20.0,
+        "exposure": 6.768295553724986
+      },
+      "expected": {
+        "q25": 0.6082487962459927,
+        "q50": 1.6700416152289135,
+        "q75": 3.7023330971676303
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.7328793073517578,
+        "hour_cos": -0.6803586707433129,
+        "log_use_today_min": 3.489196431928013,
+        "log_gap_prev_min": -0.46211314306626305,
+        "hist_log_n": 5.888141253066749,
+        "hist_app_mean_logD": 3.085793251385499,
+        "hist_lm_logR": 0.02934008206112304,
+        "is_weekend": 1,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 41.0,
+        "exposure": 34.049658081450644
+      },
+      "expected": {
+        "q25": 0.7311924439778758,
+        "q50": 2.007602510223683,
+        "q75": 4.450675451305528
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.674521135782298,
+        "hour_cos": 0.7382555366422651,
+        "log_use_today_min": 1.4242019030011086,
+        "log_gap_prev_min": 0.5410939230261066,
+        "hist_log_n": 7.42522883262491,
+        "hist_app_mean_logD": 4.082850575175943,
+        "hist_lm_logR": -0.5370585991910859,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.6823043146482349,
+        "q50": 1.873372552063316,
+        "q75": 4.153099623136459
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.7643399866435234,
+        "hour_cos": -0.6448134496253769,
+        "log_use_today_min": 3.6169942212954322,
+        "log_gap_prev_min": 0.040699807266193044,
+        "hist_log_n": 5.845162163978717,
+        "hist_app_mean_logD": 4.271572602384312,
+        "hist_lm_logR": 0.8451560841447178,
+        "is_weekend": 0,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 31.0,
+        "exposure": 7.7866391152088745
+      },
+      "expected": {
+        "q25": 0.4989372531305488,
+        "q50": 1.369909782409222,
+        "q75": 3.036967630804916
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.138568732787743,
+        "hour_cos": -0.990352819097113,
+        "log_use_today_min": 3.6497050518516407,
+        "log_gap_prev_min": -0.14902300872737761,
+        "hist_log_n": 6.666366419330666,
+        "hist_app_mean_logD": 3.3930809367846058,
+        "hist_lm_logR": 0.608638684839072,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 1.0,
+        "exposure": 2.1006126564456324
+      },
+      "expected": {
+        "q25": 1.1160556050783859,
+        "q50": 3.064304141485869,
+        "q75": 6.793288585958917
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.9727349695066209,
+        "hour_cos": -0.23191955307596065,
+        "log_use_today_min": 3.779543904715675,
+        "log_gap_prev_min": 0.6129095334113314,
+        "hist_log_n": 8.206583907357192,
+        "hist_app_mean_logD": 4.035831621819222,
+        "hist_lm_logR": 0.34544160585620753,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 20.0,
+        "exposure": 16.55113508208784
+      },
+      "expected": {
+        "q25": 1.021669965110942,
+        "q50": 2.805153695815451,
+        "q75": 6.218775194554706
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.3245548740307428,
+        "hour_cos": -0.945866868931822,
+        "log_use_today_min": 2.5344489710553937,
+        "log_gap_prev_min": 2.9650916638465716,
+        "hist_log_n": 5.798600285148206,
+        "hist_app_mean_logD": 4.46266663092418,
+        "hist_lm_logR": -1.511597620363077,
+        "is_weekend": 0,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 15.0,
+        "exposure": 25.17350480015577
+      },
+      "expected": {
+        "q25": 0.7572878051178007,
+        "q50": 2.0792513804509194,
+        "q75": 4.609514597107655
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.8233050502519758,
+        "hour_cos": -0.567599149250236,
+        "log_use_today_min": 4.8170306351689245,
+        "log_gap_prev_min": 3.514864561713826,
+        "hist_log_n": 7.925129813388185,
+        "hist_app_mean_logD": 4.500060132041763,
+        "hist_lm_logR": -0.2505293338397704,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.355411374188954,
+        "q50": 3.721492610623601,
+        "q75": 8.250216723664062
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.20184921767075722,
+        "hour_cos": -0.9794166086633938,
+        "log_use_today_min": 4.742802347227829,
+        "log_gap_prev_min": 0.5999301354427071,
+        "hist_log_n": 7.725059838998457,
+        "hist_app_mean_logD": 5.232719538530015,
+        "hist_lm_logR": 1.4976453051710128,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.2241395589077948,
+        "q50": 3.361065437106407,
+        "q75": 7.4511818723987675
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.8754398777870884,
+        "hour_cos": 0.4833270325360747,
+        "log_use_today_min": 2.020727859383173,
+        "log_gap_prev_min": 3.605630482875325,
+        "hist_log_n": 5.179380097871356,
+        "hist_app_mean_logD": 5.017008031086974,
+        "hist_lm_logR": 0.1796135863064956,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.8857663322402971,
+        "q50": 2.432009147144649,
+        "q75": 5.391547058456899
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.9574917363801911,
+        "hour_cos": 0.28846069881986774,
+        "log_use_today_min": 4.9783337651399595,
+        "log_gap_prev_min": 1.0982189146218266,
+        "hist_log_n": 8.18749015537873,
+        "hist_app_mean_logD": 3.229264060014561,
+        "hist_lm_logR": 0.9364294119427945,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.7071886627640619,
+        "q50": 1.941696397795132,
+        "q75": 4.304567486614822
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.9977393126919797,
+        "hour_cos": -0.0672031540103292,
+        "log_use_today_min": 6.803224607161326,
+        "log_gap_prev_min": 3.4026092722896975,
+        "hist_log_n": 7.758070179209198,
+        "hist_app_mean_logD": 5.3360683660288375,
+        "hist_lm_logR": -0.3563635811297978,
+        "is_weekend": 1,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 39.0,
+        "exposure": 77.83839303627532
+      },
+      "expected": {
+        "q25": 4.976261574342325,
+        "q50": 13.663099653805498,
+        "q75": 30.289871579786897
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.8218593439631477,
+        "hour_cos": 0.5696904587058347,
+        "log_use_today_min": 4.267467692673131,
+        "log_gap_prev_min": 0.9253674599751545,
+        "hist_log_n": 6.8275090545476615,
+        "hist_app_mean_logD": 3.5983168243965857,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 58.0,
+        "exposure": 39.00710826899666
+      },
+      "expected": {
+        "q25": 0.8577550210015741,
+        "q50": 2.35509973810921,
+        "q75": 5.221045767974696
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.999737358821567,
+        "hour_cos": 0.022917534258233212,
+        "log_use_today_min": 3.5808045947665366,
+        "log_gap_prev_min": 1.2262815633845632,
+        "hist_log_n": 5.479566869163274,
+        "hist_app_mean_logD": 4.834874526098501,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.5139298013068856,
+        "q50": 4.156729592104633,
+        "q75": 9.215098237366753
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.8372871208567901,
+        "hour_cos": 0.5467634563934818,
+        "log_use_today_min": 3.8441546707396426,
+        "log_gap_prev_min": 1.5406886907692874,
+        "hist_log_n": 5.328462224322488,
+        "hist_app_mean_logD": 4.068318914185584,
+        "hist_lm_logR": 0.8843484468255908,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 6.0,
+        "exposure": 12.576021664821635
+      },
+      "expected": {
+        "q25": 1.5870843822519662,
+        "q50": 4.357586865110246,
+        "q75": 9.660380871568407
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.8756966680812449,
+        "hour_cos": -0.48286162149357653,
+        "log_use_today_min": 4.865158587682555,
+        "log_gap_prev_min": 5.314083146633482,
+        "hist_log_n": 5.82996329200725,
+        "hist_app_mean_logD": 3.6915596213838593,
+        "hist_lm_logR": 2.387131538446657,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 44.0,
+        "exposure": 57.35368870026404
+      },
+      "expected": {
+        "q25": 1.4308757194061448,
+        "q50": 3.9286917004640363,
+        "q75": 8.70955859935385
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.9203544349580725,
+        "hour_cos": -0.3910853027831745,
+        "log_use_today_min": 1.702173462266639,
+        "log_gap_prev_min": 2.192274127693116,
+        "hist_log_n": 7.514805801043615,
+        "hist_app_mean_logD": 2.596483482131814,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 35.0,
+        "exposure": 8.36484895411749
+      },
+      "expected": {
+        "q25": 0.3469611245568813,
+        "q50": 0.9526356985049794,
+        "q75": 2.1119082566304463
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.7846955915602334,
+        "hour_cos": 0.6198813020134866,
+        "log_use_today_min": 4.257261658393894,
+        "log_gap_prev_min": 0.10189672298081243,
+        "hist_log_n": 5.178080347989114,
+        "hist_app_mean_logD": 3.880344848832077,
+        "hist_lm_logR": 0.44393380539764227,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 7.0,
+        "exposure": 2.9687348612724027
+      },
+      "expected": {
+        "q25": 0.8895449949355603,
+        "q50": 2.4423840529232543,
+        "q75": 5.414547297908333
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.46928786277693163,
+        "hour_cos": 0.8830452433767252,
+        "log_use_today_min": 3.5091582495145537,
+        "log_gap_prev_min": 2.350153634979212,
+        "hist_log_n": 7.350912416751238,
+        "hist_app_mean_logD": 2.7913334093809707,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 16.0,
+        "exposure": 45.76198968106701
+      },
+      "expected": {
+        "q25": 1.4234040342072287,
+        "q50": 3.9081770273646526,
+        "q75": 8.664079401410024
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.9955475221173086,
+        "hour_cos": 0.09426097392922973,
+        "log_use_today_min": 6.527014539407121,
+        "log_gap_prev_min": null,
+        "hist_log_n": 4.731811933894476,
+        "hist_app_mean_logD": 4.774003094691783,
+        "hist_lm_logR": 0.42992321701137115,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 55.0,
+        "exposure": 72.87043370206669
+      },
+      "expected": {
+        "q25": 1.7712836326879962,
+        "q50": 4.863334538793652,
+        "q75": 10.78157829205122
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.9350760331282139,
+        "hour_cos": -0.35444719249727963,
+        "log_use_today_min": 3.800780920483795,
+        "log_gap_prev_min": 0.393633943924404,
+        "hist_log_n": 6.350259220059103,
+        "hist_app_mean_logD": 5.20518665698051,
+        "hist_lm_logR": 1.0466475423198787,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 2.0964282433455628,
+        "q50": 5.756069607267066,
+        "q75": 12.760692202070933
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.978089688393389,
+        "hour_cos": 0.2081839606178232,
+        "log_use_today_min": 6.2844072491792975,
+        "log_gap_prev_min": 2.2691478975049195,
+        "hist_log_n": 6.839552604948983,
+        "hist_app_mean_logD": 3.3896399339699697,
+        "hist_lm_logR": 0.5925641178255483,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 20.0,
+        "exposure": 17.751064988781447
+      },
+      "expected": {
+        "q25": 0.7782443061533088,
+        "q50": 2.136790711485998,
+        "q75": 4.737074154748294
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.9272134228231997,
+        "hour_cos": -0.374533401095932,
+        "log_use_today_min": 2.547456361379883,
+        "log_gap_prev_min": null,
+        "hist_log_n": 10.482130125096043,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 19.0,
+        "exposure": 19.176865873390454
+      },
+      "expected": {
+        "q25": 1.3735040002255439,
+        "q50": 3.7711687276933983,
+        "q75": 8.360344238265593
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.5369052876004338,
+        "hour_cos": 0.8436425262791674,
+        "log_use_today_min": 4.827409782599384,
+        "log_gap_prev_min": 1.424137556570796,
+        "hist_log_n": 4.520383120752442,
+        "hist_app_mean_logD": 3.445760749039567,
+        "hist_lm_logR": 1.753313981503222,
+        "is_weekend": 1,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 50.0,
+        "exposure": 83.68304243481101
+      },
+      "expected": {
+        "q25": 3.0560649199351015,
+        "q50": 8.390901267100473,
+        "q75": 18.60187865557689
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.9602600067164198,
+        "hour_cos": -0.2791070036759762,
+        "log_use_today_min": 4.4662590604050525,
+        "log_gap_prev_min": 1.0692600305269637,
+        "hist_log_n": 8.964392742257722,
+        "hist_app_mean_logD": 3.5218028163502253,
+        "hist_lm_logR": 0.5859308304276347,
+        "is_weekend": 0,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 17.0,
+        "exposure": 6.569442461649674
+      },
+      "expected": {
+        "q25": 0.7800860360527597,
+        "q50": 2.141847467200235,
+        "q75": 4.748284530510422
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.4191378756661856,
+        "hour_cos": -0.9079225964706668,
+        "log_use_today_min": 2.8638905286930587,
+        "log_gap_prev_min": 1.5019386905206908,
+        "hist_log_n": 6.902242935394313,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 2.3677975610868716,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 10.0,
+        "exposure": 5.550681405149994
+      },
+      "expected": {
+        "q25": 2.285276262190374,
+        "q50": 6.274581197213261,
+        "q75": 13.910186084868384
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.9688418427930915,
+        "hour_cos": -0.2476802044033527,
+        "log_use_today_min": 4.274796688069984,
+        "log_gap_prev_min": 1.6204804984111365,
+        "hist_log_n": 7.309830241813018,
+        "hist_app_mean_logD": 3.9847295956339863,
+        "hist_lm_logR": 0.7372267602764938,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 34.0,
+        "exposure": 41.158462375692245
+      },
+      "expected": {
+        "q25": 0.9026353945117235,
+        "q50": 2.478325779708566,
+        "q75": 5.494226895969352
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.3345110987438309,
+        "hour_cos": -0.942391810669636,
+        "log_use_today_min": 5.670439373369211,
+        "log_gap_prev_min": -1.547419593079064,
+        "hist_log_n": 6.853121965628992,
+        "hist_app_mean_logD": 5.380059685420085,
+        "hist_lm_logR": 1.9881628630313468,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 59.0,
+        "exposure": 55.0176056951754
+      },
+      "expected": {
+        "q25": 2.472546624307809,
+        "q50": 6.788761085386225,
+        "q75": 15.050076971730972
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.6930286187484247,
+        "hour_cos": -0.720910073168388,
+        "log_use_today_min": 3.599051582254239,
+        "log_gap_prev_min": 1.9445312515644098,
+        "hist_log_n": 7.362164751198212,
+        "hist_app_mean_logD": 3.6365659132717765,
+        "hist_lm_logR": 0.9340138329075992,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 11.0,
+        "exposure": 16.415018872180596
+      },
+      "expected": {
+        "q25": 1.106316971690122,
+        "q50": 3.0375652097621466,
+        "q75": 6.734010762579604
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.6390462834245025,
+        "hour_cos": -0.7691682830443091,
+        "log_use_today_min": 1.7543642514451383,
+        "log_gap_prev_min": -0.2666133504967554,
+        "hist_log_n": 6.428840729670288,
+        "hist_app_mean_logD": 4.799142375556073,
+        "hist_lm_logR": 1.3810982105431084,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 16.0,
+        "exposure": 6.76615882511821
+      },
+      "expected": {
+        "q25": 1.1342604610174203,
+        "q50": 3.114288403197649,
+        "q75": 6.90409922970904
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.7006190684146993,
+        "hour_cos": -0.713535507857681,
+        "log_use_today_min": 4.011936049166139,
+        "log_gap_prev_min": -0.8839552727401325,
+        "hist_log_n": 8.936374262927762,
+        "hist_app_mean_logD": 4.091409903655854,
+        "hist_lm_logR": 0.13533261336872315,
+        "is_weekend": 0,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 28.0,
+        "exposure": 35.95235478047823
+      },
+      "expected": {
+        "q25": 1.951352855783502,
+        "q50": 5.3577425804493775,
+        "q75": 11.87763676115525
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.7504425235792858,
+        "hour_cos": 0.6609357145774111,
+        "log_use_today_min": 2.8188903025057783,
+        "log_gap_prev_min": 0.9721595679465773,
+        "hist_log_n": 5.956594984332321,
+        "hist_app_mean_logD": 4.639411613864216,
+        "hist_lm_logR": 0.039995416360088965,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.809763057298502,
+        "q50": 2.223330341975014,
+        "q75": 4.928924786046617
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.9377348535288053,
+        "hour_cos": -0.34735190294182944,
+        "log_use_today_min": 3.5740418875373976,
+        "log_gap_prev_min": 1.1631406183349742,
+        "hist_log_n": 8.43444870409456,
+        "hist_app_mean_logD": 3.664088875040012,
+        "hist_lm_logR": 1.0095955846310876,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 39.0,
+        "exposure": 54.83532642944797
+      },
+      "expected": {
+        "q25": 1.119390619126077,
+        "q50": 3.073460940942591,
+        "q75": 6.813588392492841
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.8902933183445847,
+        "hour_cos": -0.4553875353048082,
+        "log_use_today_min": 3.925612039704693,
+        "log_gap_prev_min": 0.12034988404757163,
+        "hist_log_n": 5.663539613395026,
+        "hist_app_mean_logD": 3.9760818286032005,
+        "hist_lm_logR": 1.3999907223518382,
+        "is_weekend": 1,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.2517173169971554,
+        "q50": 3.4367844585795244,
+        "q75": 7.619044179977638
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.9116309875711063,
+        "hour_cos": -0.4110096622953401,
+        "log_use_today_min": 1.7359067841095905,
+        "log_gap_prev_min": 2.1651091924000143,
+        "hist_log_n": 6.574565607095373,
+        "hist_app_mean_logD": 3.924339148898305,
+        "hist_lm_logR": 0.6999579427969518,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.1126034612249016,
+        "q50": 3.0548257439408886,
+        "q75": 6.772275825187634
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.448779408287358,
+        "hour_cos": 0.8936425698774924,
+        "log_use_today_min": 1.8572443734000452,
+        "log_gap_prev_min": -0.7496657929103381,
+        "hist_log_n": 4.996632633086527,
+        "hist_app_mean_logD": 3.3589222488988058,
+        "hist_lm_logR": -0.2793751428517628,
+        "is_weekend": 0,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.5817919185896291,
+        "q50": 1.5974001452122955,
+        "q75": 3.541293446288888
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.32784481668904364,
+        "hour_cos": -0.9447315894846151,
+        "log_use_today_min": 4.685580311997653,
+        "log_gap_prev_min": 0.5046965901201494,
+        "hist_log_n": 7.378224501620602,
+        "hist_app_mean_logD": 4.534500944888434,
+        "hist_lm_logR": -0.33390231868222964,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 55.0,
+        "exposure": 52.29674701260054
+      },
+      "expected": {
+        "q25": 0.44627399655656036,
+        "q50": 1.225314625600282,
+        "q75": 2.716413083024679
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.540935607867709,
+        "hour_cos": -0.8410640095383896,
+        "log_use_today_min": 3.3308408714106323,
+        "log_gap_prev_min": 0.26605064752458196,
+        "hist_log_n": 8.922455434083867,
+        "hist_app_mean_logD": 4.525216043907221,
+        "hist_lm_logR": -0.3832716936493299,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.5882847209559983,
+        "q50": 1.6152271433390752,
+        "q75": 3.5808143088746234
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.5182678537347962,
+        "hour_cos": 0.8552183532789318,
+        "log_use_today_min": 0.5776038933799774,
+        "log_gap_prev_min": 0.9880182605883403,
+        "hist_log_n": 6.547888522881401,
+        "hist_app_mean_logD": 4.480728423328027,
+        "hist_lm_logR": -0.6346182904755537,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.0122322020821968,
+        "q50": 2.779240850430551,
+        "q75": 6.1613287308046685
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.9849663144596501,
+        "hour_cos": 0.1727465177066489,
+        "log_use_today_min": 5.093810927465537,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.361462138229015,
+        "hist_app_mean_logD": 5.221016263443178,
+        "hist_lm_logR": 0.7510626945437662,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.082394004398487,
+        "q50": 2.9718809845185126,
+        "q75": 6.588394701959471
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.3624941989401316,
+        "hour_cos": -0.9319860276499602,
+        "log_use_today_min": 4.4028484291917085,
+        "log_gap_prev_min": -0.3013157587757749,
+        "hist_log_n": 4.930105906759237,
+        "hist_app_mean_logD": 5.152260806279057,
+        "hist_lm_logR": 1.500748159867411,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 49.0,
+        "exposure": 34.71761989304722
+      },
+      "expected": {
+        "q25": 1.8195575770915153,
+        "q50": 4.995878156771515,
+        "q75": 11.075415654655218
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.9990068787563687,
+        "hour_cos": -0.044556213903988014,
+        "log_use_today_min": 3.073107516816898,
+        "log_gap_prev_min": 2.0219337669841164,
+        "hist_log_n": 6.310918042624557,
+        "hist_app_mean_logD": 3.7207538747562077,
+        "hist_lm_logR": 0.6603370519953942,
+        "is_weekend": 0,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 12.0,
+        "exposure": 13.81150385912839
+      },
+      "expected": {
+        "q25": 0.8073509562738576,
+        "q50": 2.216707543679062,
+        "q75": 4.914242633755696
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.9966976759206432,
+        "hour_cos": 0.0812018645992112,
+        "log_use_today_min": 2.260150504652663,
+        "log_gap_prev_min": 1.1350034000264753,
+        "hist_log_n": 4.184308002852346,
+        "hist_app_mean_logD": 4.307701783708323,
+        "hist_lm_logR": -0.9983978859145943,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.5992343645785664,
+        "q50": 1.6452910918984065,
+        "q75": 3.6474633975965833
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.8770626068039533,
+        "hour_cos": 0.480376085735181,
+        "log_use_today_min": 5.162524845620839,
+        "log_gap_prev_min": -1.4870364134434741,
+        "hist_log_n": 5.244751764583125,
+        "hist_app_mean_logD": 3.525635288337642,
+        "hist_lm_logR": 0.5294211905684981,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.8763789692927872,
+        "q50": 5.151890121278535,
+        "q75": 11.421280245382382
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.28380419562032233,
+        "hour_cos": -0.9588822547885125,
+        "log_use_today_min": 4.506640744858562,
+        "log_gap_prev_min": -1.5764230765907412,
+        "hist_log_n": 7.022249468446076,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.5500623467809492,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 42.0,
+        "exposure": 60.561552879958874
+      },
+      "expected": {
+        "q25": 1.2880451291034631,
+        "q50": 3.536528113449356,
+        "q75": 7.8401669539789465
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.9978568604328565,
+        "hour_cos": 0.06543459396284765,
+        "log_use_today_min": 7.248047870776556,
+        "log_gap_prev_min": 1.033979571336498,
+        "hist_log_n": 8.725761379149834,
+        "hist_app_mean_logD": 3.5443511860894716,
+        "hist_lm_logR": 2.2175071430271514,
+        "is_weekend": 1,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 2.3835559642525848,
+        "q50": 6.544423395651106,
+        "q75": 14.508402137198294
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.17158257381983533,
+        "hour_cos": -0.9851697419030696,
+        "log_use_today_min": 4.602150679241786,
+        "log_gap_prev_min": null,
+        "hist_log_n": 11.049975225382443,
+        "hist_app_mean_logD": 5.286227892720383,
+        "hist_lm_logR": -0.40541881285085024,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 43.0,
+        "exposure": 116.47675745517452
+      },
+      "expected": {
+        "q25": 4.770251801279346,
+        "q50": 13.097467800060079,
+        "q75": 29.035916280806582
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.005062809359381254,
+        "hour_cos": -0.999987183898569,
+        "log_use_today_min": 4.558350953745855,
+        "log_gap_prev_min": 0.9117922278294216,
+        "hist_log_n": 5.753660413763528,
+        "hist_app_mean_logD": 4.300361634830287,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 37.0,
+        "exposure": 74.2931697649639
+      },
+      "expected": {
+        "q25": 1.5461784454840908,
+        "q50": 4.245273257366341,
+        "q75": 9.411391634760937
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.6832607772134893,
+        "hour_cos": -0.730174438282811,
+        "log_use_today_min": 3.810548996353931,
+        "log_gap_prev_min": 1.012971633781659,
+        "hist_log_n": 8.907130446249582,
+        "hist_app_mean_logD": 3.8438843951034514,
+        "hist_lm_logR": 1.9295012626555315,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 52.0,
+        "exposure": 27.038894695074816
+      },
+      "expected": {
+        "q25": 0.9418575313711708,
+        "q50": 2.58601625307695,
+        "q75": 5.732967056792689
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.43728185626796195,
+        "hour_cos": 0.8993245121639049,
+        "log_use_today_min": 5.136864204955541,
+        "log_gap_prev_min": 1.3530306958231795,
+        "hist_log_n": 7.048711475782438,
+        "hist_app_mean_logD": 4.951594260909793,
+        "hist_lm_logR": 1.0024146589311682,
+        "is_weekend": 0,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 4.577805541721356,
+        "q50": 12.56907668093157,
+        "q75": 27.864520364225925
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.05142038144169591,
+        "hour_cos": -0.9986770971502202,
+        "log_use_today_min": 4.878410139519012,
+        "log_gap_prev_min": 2.321520663161142,
+        "hist_log_n": 6.43264235470211,
+        "hist_app_mean_logD": 2.3117038885030494,
+        "hist_lm_logR": 1.086078373247107,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 37.0,
+        "exposure": 35.08865571126061
+      },
+      "expected": {
+        "q25": 0.8036437958115549,
+        "q50": 2.2065289583952326,
+        "q75": 4.89167761930634
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.17908921604494013,
+        "hour_cos": -0.9838328377810982,
+        "log_use_today_min": 5.7233005516868545,
+        "log_gap_prev_min": null,
+        "hist_log_n": 7.343242285524093,
+        "hist_app_mean_logD": 2.434518376301976,
+        "hist_lm_logR": 0.7548268342870886,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.49317785615116605,
+        "q50": 1.354096462771672,
+        "q75": 3.001910913573252
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.5978896900772678,
+        "hour_cos": -0.8015783919862789,
+        "log_use_today_min": 3.332722780349181,
+        "log_gap_prev_min": -0.5213832994003043,
+        "hist_log_n": 6.7651076615509655,
+        "hist_app_mean_logD": 4.639459201935642,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 17.0,
+        "exposure": 7.6628550418965755
+      },
+      "expected": {
+        "q25": 1.2133279183377987,
+        "q50": 3.3313803973788665,
+        "q75": 7.385372790713732
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.9969247915037004,
+        "hour_cos": -0.07836427812022215,
+        "log_use_today_min": 3.448561473448181,
+        "log_gap_prev_min": -0.41589843388465253,
+        "hist_log_n": 6.84071919156107,
+        "hist_app_mean_logD": 4.062419453668416,
+        "hist_lm_logR": 1.244272046044514,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 44.0,
+        "exposure": 32.298002234708065
+      },
+      "expected": {
+        "q25": 0.7030306661180961,
+        "q50": 1.9302799716918626,
+        "q75": 4.279258289629507
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.4362697999028475,
+        "hour_cos": 0.8998159043341751,
+        "log_use_today_min": 3.38964712451107,
+        "log_gap_prev_min": 1.4380069058045382,
+        "hist_log_n": 6.03167426115333,
+        "hist_app_mean_logD": 4.211493717105234,
+        "hist_lm_logR": 0.07267767973804395,
+        "is_weekend": 0,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 6.0,
+        "exposure": 4.304239278213908
+      },
+      "expected": {
+        "q25": 1.2199969017692662,
+        "q50": 3.349691128005153,
+        "q75": 7.42596604504514
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.09840755648714541,
+        "hour_cos": -0.9951461967099253,
+        "log_use_today_min": 5.10184359713296,
+        "log_gap_prev_min": 2.7202659691057782,
+        "hist_log_n": 4.48795137438294,
+        "hist_app_mean_logD": 2.9741567474667816,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 43.0,
+        "exposure": 26.867213060059115
+      },
+      "expected": {
+        "q25": 0.8230598461928709,
+        "q50": 2.2598387427142548,
+        "q75": 5.009860649649646
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.11540573704867145,
+        "hour_cos": -0.9933184362812627,
+        "log_use_today_min": 6.05585481588027,
+        "log_gap_prev_min": 0.47197630870143936,
+        "hist_log_n": 4.260995415770214,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": -0.3433104214422884,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.680054364158702,
+        "q50": 1.8671949632659102,
+        "q75": 4.139404460538854
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.47244933015240864,
+        "hour_cos": 0.8813578333676625,
+        "log_use_today_min": 3.4169670329602835,
+        "log_gap_prev_min": -2.3048574926810543,
+        "hist_log_n": 7.687383737871498,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.9126418687679063,
+        "is_weekend": 0,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 12.0,
+        "exposure": 27.380258061837623
+      },
+      "expected": {
+        "q25": 3.6734378760478754,
+        "q50": 10.08599468148718,
+        "q75": 22.35974935391549
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.04078804031978356,
+        "hour_cos": -0.9991678216230103,
+        "log_use_today_min": 3.4628988155999245,
+        "log_gap_prev_min": -1.234947295581643,
+        "hist_log_n": 6.2369781733676,
+        "hist_app_mean_logD": 4.661713848236975,
+        "hist_lm_logR": 0.8021871904811557,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 4.0,
+        "exposure": 4.598641758460223
+      },
+      "expected": {
+        "q25": 0.8371492081407192,
+        "q50": 2.2985232759680017,
+        "q75": 5.095620804670812
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.1977361694428978,
+        "hour_cos": -0.9802552765958721,
+        "log_use_today_min": 4.459082073975706,
+        "log_gap_prev_min": null,
+        "hist_log_n": 5.738837616766653,
+        "hist_app_mean_logD": 4.1481378080427795,
+        "hist_lm_logR": 0.21529294825860779,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.8790327957271378,
+        "q50": 5.159176614260212,
+        "q75": 11.437433749512065
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.23527789218366504,
+        "hour_cos": 0.9719281421224574,
+        "log_use_today_min": 3.7042587055179412,
+        "log_gap_prev_min": 0.30245872430995435,
+        "hist_log_n": 6.681804448615048,
+        "hist_app_mean_logD": 3.670447827596937,
+        "hist_lm_logR": 0.6534943144287655,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 15.0,
+        "exposure": 16.90156010064409
+      },
+      "expected": {
+        "q25": 1.5196449265427072,
+        "q50": 4.172421356788713,
+        "q75": 9.249885478123549
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.30557022192215233,
+        "hour_cos": -0.9521695434503493,
+        "log_use_today_min": 5.319257508069481,
+        "log_gap_prev_min": 0.5027586727427208,
+        "hist_log_n": 7.908369016810756,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.21068136443595253,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 30.0,
+        "exposure": 24.487219782213167
+      },
+      "expected": {
+        "q25": 0.7068068495592352,
+        "q50": 1.9406480702928999,
+        "q75": 4.302243438176273
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.9071791418690608,
+        "hour_cos": 0.4207445835155984,
+        "log_use_today_min": 0.9995733530233628,
+        "log_gap_prev_min": 1.1022488422324181,
+        "hist_log_n": 6.949846392398039,
+        "hist_app_mean_logD": 2.3442039210409336,
+        "hist_lm_logR": -0.12088947391425087,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 4.0,
+        "exposure": 4.011588826692141
+      },
+      "expected": {
+        "q25": 0.5524049065240427,
+        "q50": 1.5167135357201578,
+        "q75": 3.362418439763955
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.9784722755529105,
+        "hour_cos": 0.20637830790640094,
+        "log_use_today_min": 2.9209799749638328,
+        "log_gap_prev_min": 0.6323784213666861,
+        "hist_log_n": 5.645310498265113,
+        "hist_app_mean_logD": 4.2171388921949875,
+        "hist_lm_logR": 0.40920213853386334,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 57.0,
+        "exposure": 68.21030497293945
+      },
+      "expected": {
+        "q25": 2.1442802876684253,
+        "q50": 5.887454832994072,
+        "q75": 13.051961512519378
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.563057567977473,
+        "hour_cos": 0.8264176759625205,
+        "log_use_today_min": 2.980693878399879,
+        "log_gap_prev_min": 2.4579105546917837,
+        "hist_log_n": 8.581148569871313,
+        "hist_app_mean_logD": 4.678414849766538,
+        "hist_lm_logR": -0.14472396933755471,
+        "is_weekend": 0,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 33.0,
+        "exposure": 44.75420162998551
+      },
+      "expected": {
+        "q25": 2.947687658348887,
+        "q50": 8.093334649442376,
+        "q75": 17.942200042109057
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.0035696538313253513,
+        "hour_cos": 0.9999936287654659,
+        "log_use_today_min": 0.9071095423570346,
+        "log_gap_prev_min": 0.1438065027005495,
+        "hist_log_n": 9.131543839464662,
+        "hist_app_mean_logD": 2.77859306407987,
+        "hist_lm_logR": 0.9085297184786537,
+        "is_weekend": 0,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 55.0,
+        "exposure": 235.33996147437557
+      },
+      "expected": {
+        "q25": 3.608679726116839,
+        "q50": 9.908191114957269,
+        "q75": 21.96557472787307
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.4146862870393754,
+        "hour_cos": -0.9099644407016665,
+        "log_use_today_min": 2.7363544320893234,
+        "log_gap_prev_min": null,
+        "hist_log_n": 7.439882761530105,
+        "hist_app_mean_logD": 3.495961183952081,
+        "hist_lm_logR": -0.1787526766018922,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.6802833720442258,
+        "q50": 1.8678237400122037,
+        "q75": 4.140798402424674
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.9926999254439735,
+        "hour_cos": 0.12061035620347658,
+        "log_use_today_min": 2.80172253358918,
+        "log_gap_prev_min": 1.6927858386578196,
+        "hist_log_n": 8.187130469584519,
+        "hist_app_mean_logD": 3.1067160660356925,
+        "hist_lm_logR": 1.1958221204620512,
+        "is_weekend": 0,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 13.0,
+        "exposure": 23.719122946833483
+      },
+      "expected": {
+        "q25": 1.1971362263722947,
+        "q50": 3.286923590279123,
+        "q75": 7.286816020140553
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.9946089700633666,
+        "hour_cos": -0.10369665698318899,
+        "log_use_today_min": 3.764468957332525,
+        "log_gap_prev_min": -1.0091498111057875,
+        "hist_log_n": 8.605583955120565,
+        "hist_app_mean_logD": 3.257466107986792,
+        "hist_lm_logR": -0.20192741692644656,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.6042062949449244,
+        "q50": 1.6589422995474554,
+        "q75": 3.677726905663988
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.20062776834541804,
+        "hour_cos": 0.9796675449195698,
+        "log_use_today_min": 5.536213414698542,
+        "log_gap_prev_min": 1.573169620215973,
+        "hist_log_n": 8.431118413651566,
+        "hist_app_mean_logD": 4.056936944909445,
+        "hist_lm_logR": 0.2522016059098588,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 36.0,
+        "exposure": 11.986134443169519
+      },
+      "expected": {
+        "q25": 0.9600692627388875,
+        "q50": 2.6360193923468813,
+        "q75": 5.84381955040314
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.4256820926891895,
+        "hour_cos": -0.9048727844088097,
+        "log_use_today_min": 3.7052036509927433,
+        "log_gap_prev_min": 1.1880502225688199,
+        "hist_log_n": 7.626329426402067,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.20915826891563188,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 47.0,
+        "exposure": 80.61113160152063
+      },
+      "expected": {
+        "q25": 1.67408635447131,
+        "q50": 4.596464303273777,
+        "q75": 10.189950816062412
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.8245404254579226,
+        "hour_cos": 0.5658030459317693,
+        "log_use_today_min": 2.645782869475667,
+        "log_gap_prev_min": 0.8527480042737761,
+        "hist_log_n": 7.601761330747107,
+        "hist_app_mean_logD": 4.496983919227871,
+        "hist_lm_logR": 1.6484640786514977,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 55.0,
+        "exposure": 133.5758762483782
+      },
+      "expected": {
+        "q25": 4.495551954175559,
+        "q50": 12.343236670969922,
+        "q75": 27.36385323358615
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.3618285728787529,
+        "hour_cos": 0.9322446480664424,
+        "log_use_today_min": 3.958824705598831,
+        "log_gap_prev_min": 3.180749475052939,
+        "hist_log_n": 7.4790365431356145,
+        "hist_app_mean_logD": 4.60651498247875,
+        "hist_lm_logR": 0.9140606693326858,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.8871636973552997,
+        "q50": 5.1815012685335455,
+        "q75": 11.486925514055704
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.8682109379771329,
+        "hour_cos": 0.496195291369101,
+        "log_use_today_min": 5.450203115242555,
+        "log_gap_prev_min": 0.21597801387418825,
+        "hist_log_n": 4.957055862873972,
+        "hist_app_mean_logD": 3.817931887360487,
+        "hist_lm_logR": 0.5139386665681341,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.4448681780891623,
+        "q50": 3.967110170741714,
+        "q75": 8.794728916521127
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.7143520001981807,
+        "hour_cos": -0.6997865530380378,
+        "log_use_today_min": 2.719743032939321,
+        "log_gap_prev_min": null,
+        "hist_log_n": 7.7614340894119405,
+        "hist_app_mean_logD": 2.0683760479890796,
+        "hist_lm_logR": 1.0383953452098649,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 19.0,
+        "exposure": 5.678522046316409
+      },
+      "expected": {
+        "q25": 0.4306844709244622,
+        "q50": 1.1825111597685918,
+        "q75": 2.621521622370611
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.887447152368374,
+        "hour_cos": -0.46090948325377734,
+        "log_use_today_min": 2.807899349813927,
+        "log_gap_prev_min": 0.7481467098676389,
+        "hist_log_n": 4.553918613264521,
+        "hist_app_mean_logD": 3.233087716664796,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.9219514410992443,
+        "q50": 2.5313609880673074,
+        "q75": 5.611801215933131
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.7767292597317047,
+        "hour_cos": -0.6298346267685178,
+        "log_use_today_min": 4.788700178151985,
+        "log_gap_prev_min": -0.6622728252304642,
+        "hist_log_n": 5.4292270241932075,
+        "hist_app_mean_logD": 4.9824196346368925,
+        "hist_lm_logR": 0.6383993660898025,
+        "is_weekend": 0,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.594678349280738,
+        "q50": 4.378437281980773,
+        "q75": 9.706604383465091
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.5237912334162704,
+        "hour_cos": -0.8518466668340389,
+        "log_use_today_min": 3.7369214803241917,
+        "log_gap_prev_min": 1.1442809875764801,
+        "hist_log_n": 8.701667422778065,
+        "hist_app_mean_logD": 1.8350980273992752,
+        "hist_lm_logR": 2.144805818607197,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 52.0,
+        "exposure": 37.51542434876558
+      },
+      "expected": {
+        "q25": 0.4708017972912062,
+        "q50": 1.2926595150759603,
+        "q75": 2.8657106879210232
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.9981650428683163,
+        "hour_cos": 0.06055202057481008,
+        "log_use_today_min": 4.9086110837653605,
+        "log_gap_prev_min": -0.39299199040594424,
+        "hist_log_n": 7.979003127676227,
+        "hist_app_mean_logD": 3.742271155443864,
+        "hist_lm_logR": 0.7679387962577572,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 34.0,
+        "exposure": 15.645736349858312
+      },
+      "expected": {
+        "q25": 0.8041766914050773,
+        "q50": 2.2079921060796126,
+        "q75": 4.894921287038047
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.9926404732644183,
+        "hour_cos": 0.12109868222813815,
+        "log_use_today_min": 4.0172159884838,
+        "log_gap_prev_min": 0.04222354001514028,
+        "hist_log_n": 8.98838624549167,
+        "hist_app_mean_logD": 3.0890321130769136,
+        "hist_lm_logR": 0.7203740981682755,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 3.0,
+        "exposure": 3.5227239641411874
+      },
+      "expected": {
+        "q25": 0.9022771579222184,
+        "q50": 2.477342185468406,
+        "q75": 5.49204635539101
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.5579614154384777,
+        "hour_cos": 0.8298668922676037,
+        "log_use_today_min": 4.981659876863389,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.244816607613275,
+        "hist_app_mean_logD": 4.6463108624622595,
+        "hist_lm_logR": 1.0748690302156678,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 28.0,
+        "exposure": 19.424124183786244
+      },
+      "expected": {
+        "q25": 1.487673301730462,
+        "q50": 4.084638291252912,
+        "q75": 9.0552782623869
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.0013172651043632556,
+        "hour_cos": -0.9999991324059461,
+        "log_use_today_min": 2.6400332420701345,
+        "log_gap_prev_min": 1.795667124726862,
+        "hist_log_n": 4.871412664556724,
+        "hist_app_mean_logD": 3.4852131989456145,
+        "hist_lm_logR": 1.3313764970537285,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 49.0,
+        "exposure": 35.24223205246055
+      },
+      "expected": {
+        "q25": 0.945304322683124,
+        "q50": 2.595479954387167,
+        "q75": 5.753947237324132
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.9992672427764544,
+        "hour_cos": 0.03827502467592246,
+        "log_use_today_min": 4.019322203160688,
+        "log_gap_prev_min": 0.21603132119762347,
+        "hist_log_n": 6.293536252953832,
+        "hist_app_mean_logD": 4.331950128752529,
+        "hist_lm_logR": -0.8042895898722879,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.5383870590839808,
+        "q50": 1.4782253566636292,
+        "q75": 3.2770935844601743
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.8100122786943003,
+        "hour_cos": 0.586412916266744,
+        "log_use_today_min": 3.751545139638395,
+        "log_gap_prev_min": 2.3748420624761923,
+        "hist_log_n": 6.827673458962287,
+        "hist_app_mean_logD": 4.458683045854002,
+        "hist_lm_logR": -0.5716530442516754,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 8.0,
+        "exposure": 3.5474470020717024
+      },
+      "expected": {
+        "q25": 0.7072726299200304,
+        "q50": 1.9419269426735526,
+        "q75": 4.305078584018608
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.007359987988424332,
+        "hour_cos": 0.9999729149216043,
+        "log_use_today_min": 2.39624565016173,
+        "log_gap_prev_min": 2.602989144530631,
+        "hist_log_n": 6.791734679232444,
+        "hist_app_mean_logD": 5.455843593432532,
+        "hist_lm_logR": 0.825477646646542,
+        "is_weekend": 0,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 13.0,
+        "exposure": 6.897739219621689
+      },
+      "expected": {
+        "q25": 2.105447773098556,
+        "q50": 5.780834128183935,
+        "q75": 12.815592933040715
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.9866303634973947,
+        "hour_cos": 0.16297400352509847,
+        "log_use_today_min": 1.9275985256996062,
+        "log_gap_prev_min": 2.976916600137268,
+        "hist_log_n": 8.436703838544181,
+        "hist_app_mean_logD": 3.8557232009469806,
+        "hist_lm_logR": 0.14251861489715467,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 51.0,
+        "exposure": 56.80825372490591
+      },
+      "expected": {
+        "q25": 1.1360770385287011,
+        "q50": 3.1192760991205204,
+        "q75": 6.915156506081956
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.9732540285542527,
+        "hour_cos": -0.22973157358734533,
+        "log_use_today_min": 4.960202408595858,
+        "log_gap_prev_min": 1.7605688494764333,
+        "hist_log_n": 6.105076514807598,
+        "hist_app_mean_logD": 4.3100496249016444,
+        "hist_lm_logR": 1.6387778102269315,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 58.0,
+        "exposure": 114.32323878275622
+      },
+      "expected": {
+        "q25": 3.439462208446868,
+        "q50": 9.443578117317577,
+        "q75": 20.93556921013636
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.9999962976350086,
+        "hour_cos": -0.0027211608322859067,
+        "log_use_today_min": 3.5624311886816526,
+        "log_gap_prev_min": 2.879176934842088,
+        "hist_log_n": 7.217595449954967,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.4375788112769571,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 45.0,
+        "exposure": 107.05842364388995
+      },
+      "expected": {
+        "q25": 1.6196560437994292,
+        "q50": 4.447017424771255,
+        "q75": 9.858640434630729
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.9967315637564959,
+        "hour_cos": -0.08078483651979823,
+        "log_use_today_min": 2.6572883952847612,
+        "log_gap_prev_min": null,
+        "hist_log_n": 5.126608207430819,
+        "hist_app_mean_logD": 4.949079313586235,
+        "hist_lm_logR": -0.7578302579391367,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 6.0,
+        "exposure": 3.766763953106178
+      },
+      "expected": {
+        "q25": 0.9735970240665287,
+        "q50": 2.673161963803625,
+        "q75": 5.926161313844386
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.4951570504537421,
+        "hour_cos": -0.8688034849066562,
+        "log_use_today_min": 3.905938956127886,
+        "log_gap_prev_min": 0.624116139602261,
+        "hist_log_n": 7.370884013417738,
+        "hist_app_mean_logD": 3.418204434144403,
+        "hist_lm_logR": -0.2658074538701133,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 37.0,
+        "exposure": 71.31322467172855
+      },
+      "expected": {
+        "q25": 1.3570203984361104,
+        "q50": 3.725910436798101,
+        "q75": 8.260010649704128
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.040687952477352414,
+        "hour_cos": 0.9991719023887735,
+        "log_use_today_min": 5.5565091352015425,
+        "log_gap_prev_min": -0.11235266431362723,
+        "hist_log_n": 6.673386800188253,
+        "hist_app_mean_logD": 3.574950507683734,
+        "hist_lm_logR": -1.3595706146149116,
+        "is_weekend": 0,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 49.0,
+        "exposure": 28.30166658038014
+      },
+      "expected": {
+        "q25": 1.1436547049273098,
+        "q50": 3.140081760077194,
+        "q75": 6.961280798115111
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.061046599676413224,
+        "hour_cos": 0.9981349170668,
+        "log_use_today_min": 0.9605262086254847,
+        "log_gap_prev_min": 1.2104121524215183,
+        "hist_log_n": 5.499078504590861,
+        "hist_app_mean_logD": 3.9975126087105286,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.713957978529758,
+        "q50": 4.705938044702179,
+        "q75": 10.43264432289792
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.16742889844029146,
+        "hour_cos": -0.9858841534212174,
+        "log_use_today_min": 2.0177170396400657,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.300722946321867,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.5311753999559949,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.2546773523635506,
+        "q50": 3.4449116957807138,
+        "q75": 7.637061538948882
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.766602799702801,
+        "hour_cos": -0.6421215986772499,
+        "log_use_today_min": 2.791299834160008,
+        "log_gap_prev_min": 0.8276463736700335,
+        "hist_log_n": 6.38128544595905,
+        "hist_app_mean_logD": 4.194484501839399,
+        "hist_lm_logR": 0.3569021590376491,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 28.0,
+        "exposure": 70.96165620643299
+      },
+      "expected": {
+        "q25": 2.0050739145225576,
+        "q50": 5.505242097525439,
+        "q75": 12.204630016237754
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.7706312036160218,
+        "hour_cos": 0.6372813727179868,
+        "log_use_today_min": 6.005704501261195,
+        "log_gap_prev_min": 3.5749359388539927,
+        "hist_log_n": 6.24718614024857,
+        "hist_app_mean_logD": 4.774134167496957,
+        "hist_lm_logR": 1.466669237352857,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.555698541967848,
+        "q50": 4.271412162049745,
+        "q75": 9.469339251784726
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.40903062885166236,
+        "hour_cos": 0.912520654375129,
+        "log_use_today_min": 4.416624186134448,
+        "log_gap_prev_min": 0.8228689660530832,
+        "hist_log_n": 9.431243027581978,
+        "hist_app_mean_logD": 4.244833373071867,
+        "hist_lm_logR": 1.5549880899220443,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 17.0,
+        "exposure": 69.58060483990441
+      },
+      "expected": {
+        "q25": 5.293474299102005,
+        "q50": 14.534056496627707,
+        "q75": 32.22070510871265
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.9582718289261566,
+        "hour_cos": 0.285858534744931,
+        "log_use_today_min": 5.070179773096419,
+        "log_gap_prev_min": 1.6054941340947346,
+        "hist_log_n": 6.514995398271208,
+        "hist_app_mean_logD": 2.7681737263550206,
+        "hist_lm_logR": 0.5444598309673039,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 44.0,
+        "exposure": 66.56068873995565
+      },
+      "expected": {
+        "q25": 1.2195281373500504,
+        "q50": 3.3484040624282687,
+        "q75": 7.4231127356185524
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.17837328229009053,
+        "hour_cos": -0.9839628916605848,
+        "log_use_today_min": 2.498351444227378,
+        "log_gap_prev_min": 0.7389755248930052,
+        "hist_log_n": 6.288141496316396,
+        "hist_app_mean_logD": 3.917818025590602,
+        "hist_lm_logR": -0.9055905607086452,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 5.0,
+        "exposure": 2.455244482550227
+      },
+      "expected": {
+        "q25": 0.6406269876494113,
+        "q50": 1.7589409725367862,
+        "q75": 3.8994150320586676
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.8675802964048117,
+        "hour_cos": 0.4972971237501168,
+        "log_use_today_min": 2.526159926230516,
+        "log_gap_prev_min": 1.1520516932378742,
+        "hist_log_n": 3.3972110199720587,
+        "hist_app_mean_logD": 4.597235073752093,
+        "hist_lm_logR": 1.125917932252868,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 2.281137867639451,
+        "q50": 6.263218591708847,
+        "q75": 13.884996203343613
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.9446472687146281,
+        "hour_cos": -0.32808769819972405,
+        "log_use_today_min": 4.639397271396943,
+        "log_gap_prev_min": 1.0585723671012601,
+        "hist_log_n": 5.27387175909283,
+        "hist_app_mean_logD": 2.5413259254863148,
+        "hist_lm_logR": 1.080207582007769,
+        "is_weekend": 0,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 24.0,
+        "exposure": 41.46628444393788
+      },
+      "expected": {
+        "q25": 0.9576792413906156,
+        "q50": 2.629457217234437,
+        "q75": 5.829271794295349
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.36923985324655273,
+        "hour_cos": -0.9293341330083945,
+        "log_use_today_min": 4.114186315485078,
+        "log_gap_prev_min": 1.6518092234710289,
+        "hist_log_n": 6.258231249861901,
+        "hist_app_mean_logD": 3.1716090811344158,
+        "hist_lm_logR": 0.8986334857972591,
+        "is_weekend": 0,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 46.0,
+        "exposure": 96.10991542177587
+      },
+      "expected": {
+        "q25": 1.452133737280045,
+        "q50": 3.9870588928461723,
+        "q75": 8.838953451658483
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.09022243009128378,
+        "hour_cos": 0.9959216400442473,
+        "log_use_today_min": 4.775473291705051,
+        "log_gap_prev_min": 2.61345045639481,
+        "hist_log_n": 5.598835912703663,
+        "hist_app_mean_logD": 4.702787798777499,
+        "hist_lm_logR": 1.3947690687652516,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.587266938832711,
+        "q50": 4.358088102578958,
+        "q75": 9.661492070267307
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.09381620725953688,
+        "hour_cos": 0.9955895335204341,
+        "log_use_today_min": 3.7825813935921904,
+        "log_gap_prev_min": 3.2600402864546005,
+        "hist_log_n": 8.823543831766377,
+        "hist_app_mean_logD": 4.226912252138192,
+        "hist_lm_logR": -0.1896356675810198,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.7224810739779433,
+        "q50": 1.9836840898086592,
+        "q75": 4.397650449576829
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.5563180683898652,
+        "hour_cos": 0.8309694379355773,
+        "log_use_today_min": 4.4106334004518795,
+        "log_gap_prev_min": 1.4657749898979928,
+        "hist_log_n": 6.411290296955494,
+        "hist_app_mean_logD": 4.338241451901302,
+        "hist_lm_logR": 2.1531040801241694,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.924395605763676,
+        "q50": 5.2837272603318635,
+        "q75": 11.713551407311558
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.9540239809802035,
+        "hour_cos": 0.29973028494745796,
+        "log_use_today_min": 4.248805716214508,
+        "log_gap_prev_min": 1.841221800698935,
+        "hist_log_n": 8.67808396364273,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.112226347749435,
+        "q50": 3.0537903202761316,
+        "q75": 6.7699803834042305
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.9927846158719447,
+        "hour_cos": -0.11991124421002111,
+        "log_use_today_min": 5.084269574406193,
+        "log_gap_prev_min": -0.49307380152666913,
+        "hist_log_n": 6.764777246429214,
+        "hist_app_mean_logD": 4.382640312502557,
+        "hist_lm_logR": 1.2233170518885186,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.5392738376252104,
+        "q50": 4.2263155832495425,
+        "q75": 9.369364164494382
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.9025399959899133,
+        "hour_cos": -0.4306060329797148,
+        "log_use_today_min": 5.123694695076444,
+        "log_gap_prev_min": 0.9326394959177998,
+        "hist_log_n": 6.726601564535371,
+        "hist_app_mean_logD": 4.531210316446224,
+        "hist_lm_logR": -0.5753597040752862,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 5.0,
+        "exposure": 2.8302246643094477
+      },
+      "expected": {
+        "q25": 1.1727589331687218,
+        "q50": 3.2199919426246355,
+        "q75": 7.138434535452097
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.2927359211502084,
+        "hour_cos": -0.956193327977318,
+        "log_use_today_min": 1.851563156330561,
+        "log_gap_prev_min": 2.3116490005932904,
+        "hist_log_n": 6.530045501321337,
+        "hist_app_mean_logD": 6.142072944919859,
+        "hist_lm_logR": -0.016480927813226298,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 45.0,
+        "exposure": 53.050614583379904
+      },
+      "expected": {
+        "q25": 1.1588066751132167,
+        "q50": 3.181683849418507,
+        "q75": 7.053508914393852
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.3726615329227562,
+        "hour_cos": -0.9279673388000579,
+        "log_use_today_min": 1.0056524229500825,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.674459386220546,
+        "hist_app_mean_logD": 3.847199385014427,
+        "hist_lm_logR": 1.7896241237646773,
+        "is_weekend": 0,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 2.4451350400364156,
+        "q50": 6.713498319960108,
+        "q75": 14.88322614305669
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.034568345335452014,
+        "hour_cos": -0.9994023361493453,
+        "log_use_today_min": 5.3862562496296675,
+        "log_gap_prev_min": 1.3343203651248627,
+        "hist_log_n": 9.349288331403182,
+        "hist_app_mean_logD": 3.3888773896016895,
+        "hist_lm_logR": 0.47764430374778577,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.8567095512445387,
+        "q50": 2.3522292383852674,
+        "q75": 5.214682126472323
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.7570098898797566,
+        "hour_cos": -0.6534034179771627,
+        "log_use_today_min": 5.637010287027815,
+        "log_gap_prev_min": 2.2393626196930843,
+        "hist_log_n": 3.0507155018507133,
+        "hist_app_mean_logD": 4.350659072063614,
+        "hist_lm_logR": 1.2902715661646167,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.688046069394563,
+        "q50": 4.634792870469388,
+        "q75": 10.274921826126658
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.5446933663404568,
+        "hour_cos": -0.8386352822679838,
+        "log_use_today_min": 2.6595228605566907,
+        "log_gap_prev_min": 1.708734658010238,
+        "hist_log_n": 3.546791327229588,
+        "hist_app_mean_logD": 4.359443419149744,
+        "hist_lm_logR": 0.8451610870549437,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 19.0,
+        "exposure": 23.232275840970164
+      },
+      "expected": {
+        "q25": 1.7721171555487278,
+        "q50": 4.865623105369134,
+        "q75": 10.78665183974022
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.9999865375712225,
+        "hour_cos": -0.0051888993358970474,
+        "log_use_today_min": 1.5280235665494408,
+        "log_gap_prev_min": 2.6603918661872292,
+        "hist_log_n": 5.8213722433934585,
+        "hist_app_mean_logD": 3.6016604890212602,
+        "hist_lm_logR": 0.5927604630054825,
+        "is_weekend": 1,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.8112503233582053,
+        "q50": 2.22741386211998,
+        "q75": 4.937977585478557
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.8653441546067699,
+        "hour_cos": -0.501178106153785,
+        "log_use_today_min": 4.169143161275541,
+        "log_gap_prev_min": 1.4386003873054853,
+        "hist_log_n": 6.691197168317834,
+        "hist_app_mean_logD": 3.2048557282621464,
+        "hist_lm_logR": 1.6770350783934829,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 29.0,
+        "exposure": 18.184511855735316
+      },
+      "expected": {
+        "q25": 1.0012055096366552,
+        "q50": 2.7489653523514113,
+        "q75": 6.094210655692349
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.8742495240285941,
+        "hour_cos": -0.48547684778553196,
+        "log_use_today_min": 5.290653020331742,
+        "log_gap_prev_min": 0.5734286092766103,
+        "hist_log_n": 7.744872391074421,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.49553901194332617,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.2737785997035582,
+        "q50": 3.497357139417387,
+        "q75": 7.7533284032000935
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.7169269887668753,
+        "hour_cos": 0.6971482573869496,
+        "log_use_today_min": 6.459289413513824,
+        "log_gap_prev_min": 1.500943671114079,
+        "hist_log_n": 7.406397532597309,
+        "hist_app_mean_logD": 4.271442030747514,
+        "hist_lm_logR": -0.6443005194462319,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.9010468922324097,
+        "q50": 2.473964299786677,
+        "q75": 5.4845578845386225
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.9267674303181511,
+        "hour_cos": 0.37563563475992373,
+        "log_use_today_min": 4.731733174929022,
+        "log_gap_prev_min": -2.8801045991404077,
+        "hist_log_n": 6.069242377930098,
+        "hist_app_mean_logD": 3.4403511868205103,
+        "hist_lm_logR": 0.07728864529418233,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 42.0,
+        "exposure": 17.523621850815726
+      },
+      "expected": {
+        "q25": 0.7215792312825262,
+        "q50": 1.9812079405075307,
+        "q75": 4.3921610477394735
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.8070889739855488,
+        "hour_cos": 0.590429833317181,
+        "log_use_today_min": 3.534434930034064,
+        "log_gap_prev_min": 1.564041236319288,
+        "hist_log_n": 8.25790849433611,
+        "hist_app_mean_logD": 4.733694259487746,
+        "hist_lm_logR": 1.077130394897588,
+        "is_weekend": 0,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 2.143783314467276,
+        "q50": 5.886090315821667,
+        "q75": 13.048936499823299
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.33114617005409686,
+        "hour_cos": -0.9435794688623228,
+        "log_use_today_min": 2.8314192249055288,
+        "log_gap_prev_min": -3.842865733745139,
+        "hist_log_n": 8.275301461201709,
+        "hist_app_mean_logD": 3.9293248736650317,
+        "hist_lm_logR": 0.9622054624433534,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.9151833119182676,
+        "q50": 2.5127780373747015,
+        "q75": 5.570604474028685
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.990346618582757,
+        "hour_cos": 0.1386130407346266,
+        "log_use_today_min": 4.051055412402558,
+        "log_gap_prev_min": -1.2610618149491908,
+        "hist_log_n": 6.955607632276619,
+        "hist_app_mean_logD": 3.8165360299750364,
+        "hist_lm_logR": -0.48656202043282293,
+        "is_weekend": 0,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.7197152049975658,
+        "q50": 1.9760899666011664,
+        "q75": 4.380814956713248
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.9982781270113306,
+        "hour_cos": 0.05865817190085033,
+        "log_use_today_min": 3.63212102220421,
+        "log_gap_prev_min": 1.656429144283535,
+        "hist_log_n": 8.169964857189898,
+        "hist_app_mean_logD": 4.45618180029412,
+        "hist_lm_logR": 0.13553084380758051,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 42.0,
+        "exposure": 61.556035105795445
+      },
+      "expected": {
+        "q25": 1.50252136850471,
+        "q50": 4.125405966539297,
+        "q75": 9.14565655723357
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.33270771294452606,
+        "hour_cos": -0.9430299983283792,
+        "log_use_today_min": 2.6670127491980438,
+        "log_gap_prev_min": 1.690980270345194,
+        "hist_log_n": 7.093774629497533,
+        "hist_app_mean_logD": 3.0012395073038065,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 46.0,
+        "exposure": 54.5158991373449
+      },
+      "expected": {
+        "q25": 0.7360411668602069,
+        "q50": 2.020915432574179,
+        "q75": 4.4801890110808085
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.13253602372679177,
+        "hour_cos": 0.9911781890329767,
+        "log_use_today_min": 6.79792674047753,
+        "log_gap_prev_min": -0.508584172756045,
+        "hist_log_n": 5.792811294798589,
+        "hist_app_mean_logD": 4.291674342257216,
+        "hist_lm_logR": 0.4004508848459864,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 56.0,
+        "exposure": 82.68046481965709
+      },
+      "expected": {
+        "q25": 1.4381093845263822,
+        "q50": 3.948552852439979,
+        "q75": 8.753588999337822
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.914323770855397,
+        "hour_cos": -0.40498400221338066,
+        "log_use_today_min": 6.442535434861553,
+        "log_gap_prev_min": 0.09540849677807361,
+        "hist_log_n": 7.756901197986664,
+        "hist_app_mean_logD": 5.516052266496653,
+        "hist_lm_logR": -0.34545900586898926,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 15.0,
+        "exposure": 14.558456590396915
+      },
+      "expected": {
+        "q25": 1.085882989476587,
+        "q50": 2.9814605353722112,
+        "q75": 6.60963171058143
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.8966449623936237,
+        "hour_cos": 0.44275028110000914,
+        "log_use_today_min": 5.567335646849401,
+        "log_gap_prev_min": 2.8887161483106505,
+        "hist_log_n": 6.841058258687501,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.20637695234668257,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.2905284117358498,
+        "q50": 3.543346351913709,
+        "q75": 7.855282379667003
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.8301507808177329,
+        "hour_cos": -0.5575389503054549,
+        "log_use_today_min": 2.794045006278096,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.670628209764125,
+        "hist_app_mean_logD": 3.7197593440959333,
+        "hist_lm_logR": 0.132380230850201,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 35.0,
+        "exposure": 21.05308235571899
+      },
+      "expected": {
+        "q25": 0.40939228725997107,
+        "q50": 1.124050159897716,
+        "q75": 2.491918807242086
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.987657811765902,
+        "hour_cos": -0.15662709490311771,
+        "log_use_today_min": 5.188427367479984,
+        "log_gap_prev_min": 4.058779286591864,
+        "hist_log_n": 8.96585727954818,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 1.2397865423434369,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.9085335205169252,
+        "q50": 5.240175439711952,
+        "q75": 11.617000910933116
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.39684097488096826,
+        "hour_cos": 0.9178873790697434,
+        "log_use_today_min": 4.898015864032668,
+        "log_gap_prev_min": 1.0479276335863845,
+        "hist_log_n": 2.8459912729860077,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 1.267534046744345,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 26.0,
+        "exposure": 41.512264667085965
+      },
+      "expected": {
+        "q25": 1.7201474721618655,
+        "q50": 4.72293226155326,
+        "q75": 10.470318983777302
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.33835356580151243,
+        "hour_cos": 0.9410190564007732,
+        "log_use_today_min": 4.6322943698457575,
+        "log_gap_prev_min": 1.5977738140337059,
+        "hist_log_n": 4.457421633846965,
+        "hist_app_mean_logD": 3.8156875951605134,
+        "hist_lm_logR": 0.5626032881866486,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 14.0,
+        "exposure": 8.760739594363502
+      },
+      "expected": {
+        "q25": 1.239496053341817,
+        "q50": 3.4032290795618145,
+        "q75": 7.544654901774986
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.4912356135453359,
+        "hour_cos": -0.8710267343685482,
+        "log_use_today_min": 5.7205234286208295,
+        "log_gap_prev_min": 3.2191064209516185,
+        "hist_log_n": 4.8171025470370274,
+        "hist_app_mean_logD": 3.718508207069485,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 24.0,
+        "exposure": 24.88676907114582
+      },
+      "expected": {
+        "q25": 1.277942481154981,
+        "q50": 3.5087897231687633,
+        "q75": 7.778673420248102
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.13606907851387545,
+        "hour_cos": 0.9906993519087336,
+        "log_use_today_min": 4.892278542623269,
+        "log_gap_prev_min": 1.226240374344801,
+        "hist_log_n": 6.101972428043251,
+        "hist_app_mean_logD": 4.733993336377425,
+        "hist_lm_logR": 0.7735327333833916,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 24.0,
+        "exposure": 15.510730482659284
+      },
+      "expected": {
+        "q25": 0.8866675130248612,
+        "q50": 2.4344834790666443,
+        "q75": 5.3970324313270375
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.8134545763948204,
+        "hour_cos": 0.5816284485325002,
+        "log_use_today_min": 5.033367482900076,
+        "log_gap_prev_min": -0.293873303611349,
+        "hist_log_n": 6.271434238059507,
+        "hist_app_mean_logD": 2.6549334925927632,
+        "hist_lm_logR": 0.06744473508100834,
+        "is_weekend": 1,
+        "category": "utility"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.742657801294552,
+        "q50": 2.039082430891828,
+        "q75": 4.5204636237217635
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.8284804939273545,
+        "hour_cos": 0.5600179204113801,
+        "log_use_today_min": 4.894348352877697,
+        "log_gap_prev_min": 0.9033326235801669,
+        "hist_log_n": 4.317610675495091,
+        "hist_app_mean_logD": 4.691375576107558,
+        "hist_lm_logR": -0.1763510074432214,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 44.0,
+        "exposure": 20.02014637595787
+      },
+      "expected": {
+        "q25": 0.6278323073600618,
+        "q50": 1.7238111890195147,
+        "q75": 3.821535439702222
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.6206536155709547,
+        "hour_cos": -0.7840848738999507,
+        "log_use_today_min": 4.495100465687698,
+        "log_gap_prev_min": 1.0027403403578845,
+        "hist_log_n": 5.132018878948327,
+        "hist_app_mean_logD": 3.7170329904755883,
+        "hist_lm_logR": -0.023830833419669406,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 35.0,
+        "exposure": 84.89290399702173
+      },
+      "expected": {
+        "q25": 1.8081690553881338,
+        "q50": 4.9646092002228634,
+        "q75": 11.00609517084913
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.34058156191233885,
+        "hour_cos": -0.9402149752505284,
+        "log_use_today_min": 1.6307957810135187,
+        "log_gap_prev_min": -0.7799326877243071,
+        "hist_log_n": 5.325911137582779,
+        "hist_app_mean_logD": 4.310758529040228,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 28.0,
+        "exposure": 59.03816696557767
+      },
+      "expected": {
+        "q25": 1.8155405487869134,
+        "q50": 4.984848781161333,
+        "q75": 11.05096451404273
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.35140789328165134,
+        "hour_cos": -0.9362224588949741,
+        "log_use_today_min": 4.148361008548641,
+        "log_gap_prev_min": 0.7073724201235543,
+        "hist_log_n": 10.501304602805813,
+        "hist_app_mean_logD": 3.130630932098833,
+        "hist_lm_logR": -0.18863592560055542,
+        "is_weekend": 1,
+        "category": "rewards"
+      },
+      "personal": {
+        "n_events": 7.0,
+        "exposure": 10.197206875085678
+      },
+      "expected": {
+        "q25": 1.3591102418260907,
+        "q50": 3.7316484266669154,
+        "q75": 8.272731260740885
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.4359690370286432,
+        "hour_cos": 0.8999616651570874,
+        "log_use_today_min": 3.2857093008151974,
+        "log_gap_prev_min": 0.055050753474500835,
+        "hist_log_n": 9.478658039926863,
+        "hist_app_mean_logD": 5.0575376012454125,
+        "hist_lm_logR": 0.7898729756714562,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.216520449467106,
+        "q50": 3.3401459878358692,
+        "q75": 7.4048053218370535
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.9455707827536015,
+        "hour_cos": 0.3254164943618276,
+        "log_use_today_min": 2.310022640449631,
+        "log_gap_prev_min": 2.290280883081998,
+        "hist_log_n": 6.026346037228597,
+        "hist_app_mean_logD": 4.992411149232771,
+        "hist_lm_logR": 1.208916794829328,
+        "is_weekend": 1,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 11.0,
+        "exposure": 9.635202176545857
+      },
+      "expected": {
+        "q25": 1.3361557468829537,
+        "q50": 3.668623292793741,
+        "q75": 8.133010168185903
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.6225297364921494,
+        "hour_cos": 0.7825961456479421,
+        "log_use_today_min": 6.30318755219544,
+        "log_gap_prev_min": 1.0969251583992206,
+        "hist_log_n": 6.101469212438097,
+        "hist_app_mean_logD": 4.767954124950564,
+        "hist_lm_logR": -0.5013555884155865,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 19.0,
+        "exposure": 158.64558193105205
+      },
+      "expected": {
+        "q25": 5.365566513998033,
+        "q50": 14.731996878513316,
+        "q75": 32.65952125583042
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.06916449957069826,
+        "hour_cos": 0.9976052686304012,
+        "log_use_today_min": 6.366798017186589,
+        "log_gap_prev_min": 0.6712078703527695,
+        "hist_log_n": 4.876161610930377,
+        "hist_app_mean_logD": 2.826353042748865,
+        "hist_lm_logR": 0.6887906056339475,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 25.0,
+        "exposure": 21.31913943165219
+      },
+      "expected": {
+        "q25": 0.7897852329029247,
+        "q50": 2.1684781197786602,
+        "q75": 4.807322308695826
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.9010581231252375,
+        "hour_cos": 0.4336983499507744,
+        "log_use_today_min": 5.86823547880582,
+        "log_gap_prev_min": 0.9080879901952241,
+        "hist_log_n": 3.692488244877688,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.5078839544532164,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.1866088766101353,
+        "q50": 3.2580191151541675,
+        "q75": 7.222737380461438
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.5677646125619492,
+        "hour_cos": 0.8231909527699995,
+        "log_use_today_min": 4.379716758224865,
+        "log_gap_prev_min": 1.3497610119439891,
+        "hist_log_n": 6.486244188293847,
+        "hist_app_mean_logD": 4.332657189512106,
+        "hist_lm_logR": 0.9223423446293856,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 23.0,
+        "exposure": 17.4100856990366
+      },
+      "expected": {
+        "q25": 1.2473766740563101,
+        "q50": 3.42486654868344,
+        "q75": 7.592623238214887
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.3059894354072982,
+        "hour_cos": -0.9520349076683705,
+        "log_use_today_min": 5.85664630429113,
+        "log_gap_prev_min": 1.877793596610076,
+        "hist_log_n": 5.112220527866981,
+        "hist_app_mean_logD": 2.755325414309416,
+        "hist_lm_logR": null,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 16.0,
+        "exposure": 20.763914791301275
+      },
+      "expected": {
+        "q25": 1.1532457311811415,
+        "q50": 3.166415413469537,
+        "q75": 7.019660155632169
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.8091631383064951,
+        "hour_cos": 0.5875840498226479,
+        "log_use_today_min": 4.051866931525982,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.5361998209430405,
+        "hist_app_mean_logD": 3.995904310925343,
+        "hist_lm_logR": -0.4028065935099425,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 51.0,
+        "exposure": 91.53817352235954
+      },
+      "expected": {
+        "q25": 1.6357378713785695,
+        "q50": 4.491172582121109,
+        "q75": 9.956528474650975
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.9563280369201581,
+        "hour_cos": 0.2922955452969422,
+        "log_use_today_min": 4.309044749239269,
+        "log_gap_prev_min": -0.3465081486647099,
+        "hist_log_n": 4.172748382979943,
+        "hist_app_mean_logD": 4.3010179038260326,
+        "hist_lm_logR": -0.26165536012641233,
+        "is_weekend": 0,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.2897567526852045,
+        "q50": 3.5412276420448205,
+        "q75": 7.85058538912536
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.8442816108346698,
+        "hour_cos": -0.5358997682462786,
+        "log_use_today_min": 2.5613023636459213,
+        "log_gap_prev_min": 2.532133808231868,
+        "hist_log_n": 5.480111192909964,
+        "hist_app_mean_logD": 4.4513185893454725,
+        "hist_lm_logR": 0.6919610750805956,
+        "is_weekend": 0,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.4483757156792687,
+        "q50": 3.9767406604008966,
+        "q75": 8.816078851925123
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": -0.9875076398114304,
+        "hour_cos": -0.15757113096648862,
+        "log_use_today_min": 4.570874065067241,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.900347441539243,
+        "hist_app_mean_logD": 4.154066022744788,
+        "hist_lm_logR": 1.4296867990542501,
+        "is_weekend": 0,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 36.0,
+        "exposure": 42.56036570544226
+      },
+      "expected": {
+        "q25": 1.0386749085827625,
+        "q50": 2.851843411336186,
+        "q75": 6.3222821236596225
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.5848677978971251,
+        "hour_cos": -0.8111286328215567,
+        "log_use_today_min": 4.117033355286822,
+        "log_gap_prev_min": -0.8498114699609238,
+        "hist_log_n": 7.239703942596168,
+        "hist_app_mean_logD": 4.243497506735121,
+        "hist_lm_logR": -0.9642728232220052,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.8844075563266456,
+        "q50": 2.428278416667953,
+        "q75": 5.383276362209253
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.2901440992785584,
+        "hour_cos": 0.9569829683196217,
+        "log_use_today_min": 2.2792666471839986,
+        "log_gap_prev_min": 1.6457584472711302,
+        "hist_log_n": 7.319656214733311,
+        "hist_app_mean_logD": 5.171302626897285,
+        "hist_lm_logR": 0.925455994734935,
+        "is_weekend": 0,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 23.0,
+        "exposure": 12.172701099818951
+      },
+      "expected": {
+        "q25": 1.1771009960722552,
+        "q50": 3.2319137512489946,
+        "q75": 7.16486412034721
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.03729083002831293,
+        "hour_cos": -0.9993044551065503,
+        "log_use_today_min": 3.966587373784608,
+        "log_gap_prev_min": 1.6719890527628964,
+        "hist_log_n": 4.60901387065498,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 1.5484197097289107,
+        "is_weekend": 1,
+        "category": "shopping_finance"
+      },
+      "personal": {
+        "n_events": 28.0,
+        "exposure": 37.530497246278344
+      },
+      "expected": {
+        "q25": 1.5900782159633435,
+        "q50": 4.36580690092114,
+        "q75": 9.678603956768836
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.9505271809226757,
+        "hour_cos": -0.3106413982829573,
+        "log_use_today_min": 3.9281174347814876,
+        "log_gap_prev_min": null,
+        "hist_log_n": 8.001564612615168,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.5572768655756248,
+        "is_weekend": 0,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.6583298614678335,
+        "q50": 4.553202402570849,
+        "q75": 10.094043046245027
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.14256246680589996,
+        "hour_cos": -0.9897858066562769,
+        "log_use_today_min": 6.459244440330574,
+        "log_gap_prev_min": 1.358290841680471,
+        "hist_log_n": 5.420473789861705,
+        "hist_app_mean_logD": 3.765878528094535,
+        "hist_lm_logR": 1.0764001432055441,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 2.2173831778183954,
+        "q50": 6.088170180886982,
+        "q75": 13.496929511422554
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 1.6094379124341003,
+        "hour_sin": 0.7718480596555991,
+        "hour_cos": -0.6358070248164035,
+        "log_use_today_min": 5.241272140489945,
+        "log_gap_prev_min": 2.0370902461046474,
+        "hist_log_n": 7.655586831973976,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": 0.15123489893680564,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 4.0,
+        "exposure": 2.3227742656097234
+      },
+      "expected": {
+        "q25": 0.59862007706869,
+        "q50": 1.643604470056258,
+        "q75": 3.643724307617238
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.9871075671334869,
+        "hour_cos": 0.16005827347503346,
+        "log_use_today_min": 4.051047521445129,
+        "log_gap_prev_min": 1.5526417230190241,
+        "hist_log_n": 6.651945688268931,
+        "hist_app_mean_logD": 2.6401110608022362,
+        "hist_lm_logR": 0.5821244435481193,
+        "is_weekend": 1,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.7582213522669166,
+        "q50": 2.0818145792577636,
+        "q75": 4.615196979924145
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.2847979214509938,
+        "hour_cos": 0.958587577604255,
+        "log_use_today_min": 4.3710525205323965,
+        "log_gap_prev_min": 1.8981364446305462,
+        "hist_log_n": 4.521830736802175,
+        "hist_app_mean_logD": 4.088875067379383,
+        "hist_lm_logR": -0.5263179864652849,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 15.0,
+        "exposure": 12.473621393313023
+      },
+      "expected": {
+        "q25": 0.9197403866092138,
+        "q50": 2.5252901942824626,
+        "q75": 5.598342808339718
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.8007679859414948,
+        "hour_cos": -0.5989746511257401,
+        "log_use_today_min": 4.095226764903149,
+        "log_gap_prev_min": -0.8329481663402736,
+        "hist_log_n": 6.175375001685891,
+        "hist_app_mean_logD": 4.99486159768807,
+        "hist_lm_logR": -1.0603539534514934,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 23.0,
+        "exposure": 8.294597683508801
+      },
+      "expected": {
+        "q25": 0.7244605695365279,
+        "q50": 1.9891191025541022,
+        "q75": 4.4096993873922035
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.9707473540470375,
+        "hour_cos": -0.24010325822586345,
+        "log_use_today_min": 3.7620294605348534,
+        "log_gap_prev_min": 1.4945042791589658,
+        "hist_log_n": 7.238384688362382,
+        "hist_app_mean_logD": 3.1623482570649943,
+        "hist_lm_logR": 1.3661904271570462,
+        "is_weekend": 1,
+        "category": "browser_search"
+      },
+      "personal": {
+        "n_events": 14.0,
+        "exposure": 8.587454059179027
+      },
+      "expected": {
+        "q25": 0.7768080190388875,
+        "q50": 2.1328471619593827,
+        "q75": 4.728331657675424
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.11558917704889339,
+        "hour_cos": 0.9932971066851849,
+        "log_use_today_min": 2.576193080500057,
+        "log_gap_prev_min": null,
+        "hist_log_n": 7.624561079887054,
+        "hist_app_mean_logD": 4.278941707848525,
+        "hist_lm_logR": -0.05688279857386369,
+        "is_weekend": 1,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 9.0,
+        "exposure": 8.680916318108595
+      },
+      "expected": {
+        "q25": 1.0547764011527145,
+        "q50": 2.8960525619750044,
+        "q75": 6.420289861978964
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": 0.37291871897753176,
+        "hour_cos": -0.9278640143017493,
+        "log_use_today_min": 3.831954474245825,
+        "log_gap_prev_min": null,
+        "hist_log_n": 6.448644159006828,
+        "hist_app_mean_logD": 3.2963301541087784,
+        "hist_lm_logR": 0.3339698720978903,
+        "is_weekend": 1,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 59.0,
+        "exposure": 86.50518607260852
+      },
+      "expected": {
+        "q25": 1.3046529988182283,
+        "q50": 3.5821276012496415,
+        "q75": 7.941256945603943
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.7863249283818997,
+        "hour_cos": -0.6178131651277757,
+        "log_use_today_min": 3.0296610760601497,
+        "log_gap_prev_min": 2.218119716320336,
+        "hist_log_n": 9.057605255612627,
+        "hist_app_mean_logD": 3.4877257293376087,
+        "hist_lm_logR": -0.353231267523477,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 8.0,
+        "exposure": 11.796455522358817
+      },
+      "expected": {
+        "q25": 0.6781607505363533,
+        "q50": 1.861995752725742,
+        "q75": 4.12787827515133
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.6393783375612949,
+        "hour_cos": -0.7688922820898613,
+        "log_use_today_min": 2.349831383682738,
+        "log_gap_prev_min": 3.0345530366787212,
+        "hist_log_n": 8.239920962715422,
+        "hist_app_mean_logD": 5.174270525110399,
+        "hist_lm_logR": -0.370599234095667,
+        "is_weekend": 0,
+        "category": "email"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 0.8606214347870668,
+        "q50": 2.3629699227076557,
+        "q75": 5.238493264284932
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": -0.9860151335208148,
+        "hour_cos": 0.16665580238302474,
+        "log_use_today_min": 4.724889596143063,
+        "log_gap_prev_min": 3.4571692896446917,
+        "hist_log_n": 6.26824324024005,
+        "hist_app_mean_logD": 3.5892290488128644,
+        "hist_lm_logR": 0.5419135744215668,
+        "is_weekend": 0,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 43.0,
+        "exposure": 27.379591525950566
+      },
+      "expected": {
+        "q25": 1.293048924277963,
+        "q50": 3.5502668108821687,
+        "q75": 7.870624419082594
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 3.4011973816621555,
+        "hour_sin": -0.9285694311809704,
+        "hour_cos": 0.37115874161367834,
+        "log_use_today_min": 4.5631529036745615,
+        "log_gap_prev_min": 2.813965103516712,
+        "hist_log_n": 7.8384795991412775,
+        "hist_app_mean_logD": 4.377665132628347,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "messaging"
+      },
+      "personal": {
+        "n_events": 37.0,
+        "exposure": 46.95671514903683
+      },
+      "expected": {
+        "q25": 2.1038320572517306,
+        "q50": 5.776397929182413,
+        "q75": 12.805758276084154
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": -0.9711929329542299,
+        "hour_cos": -0.23829453829192274,
+        "log_use_today_min": 1.6266209693573797,
+        "log_gap_prev_min": 0.9033235971742247,
+        "hist_log_n": 9.684614618209485,
+        "hist_app_mean_logD": 2.5466388060993808,
+        "hist_lm_logR": 0.9492588285206908,
+        "is_weekend": 1,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 54.0,
+        "exposure": 29.24598857935682
+      },
+      "expected": {
+        "q25": 0.5780651278620558,
+        "q50": 1.5871676619838706,
+        "q75": 3.51860894491039
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.302585092994046,
+        "hour_sin": 0.6019149683043201,
+        "hour_cos": 0.7985601861670849,
+        "log_use_today_min": 3.8702016601256055,
+        "log_gap_prev_min": 1.5235822015053415,
+        "hist_log_n": 9.726243901328688,
+        "hist_app_mean_logD": 5.476317581032159,
+        "hist_lm_logR": 1.0043045085793465,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 1.0,
+        "exposure": 0.6480741966964717
+      },
+      "expected": {
+        "q25": 1.7245025265468759,
+        "q50": 4.734889740309388,
+        "q75": 10.496827646168583
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.15629517983500504,
+        "hour_cos": -0.9877103911371711,
+        "log_use_today_min": 5.3781071861320795,
+        "log_gap_prev_min": 2.0789900404665653,
+        "hist_log_n": 4.753266180172503,
+        "hist_app_mean_logD": 4.487867363860956,
+        "hist_lm_logR": 0.9070918391435632,
+        "is_weekend": 0,
+        "category": "calls"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.226488400156249,
+        "q50": 3.367514545853839,
+        "q75": 7.465478970474122
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": -0.6049625172836534,
+        "hour_cos": -0.7962539498689004,
+        "log_use_today_min": 5.463753559660092,
+        "log_gap_prev_min": 1.213030355708242,
+        "hist_log_n": 5.223454301790644,
+        "hist_app_mean_logD": 3.87176397158965,
+        "hist_lm_logR": 0.846375723183953,
+        "is_weekend": 1,
+        "category": "games"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.6790352853782464,
+        "q50": 4.610052362331988,
+        "q75": 10.220074329344197
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.70805020110221,
+        "hour_sin": 0.9996119520207206,
+        "hour_cos": 0.027855796117225537,
+        "log_use_today_min": 5.418738436135492,
+        "log_gap_prev_min": 1.22588772649742,
+        "hist_log_n": 8.98451904368748,
+        "hist_app_mean_logD": 4.466597529277173,
+        "hist_lm_logR": null,
+        "is_weekend": 0,
+        "category": "social"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.610261862320097,
+        "q50": 4.421224239304511,
+        "q75": 9.801459246231527
+      }
+    },
+    {
+      "input": {
+        "log_elapsed_min": 2.995732273553991,
+        "hour_sin": 0.26418707645979955,
+        "hour_cos": 0.9644714555815657,
+        "log_use_today_min": 4.088081960360968,
+        "log_gap_prev_min": 2.1553467318391153,
+        "hist_log_n": 5.017971235268275,
+        "hist_app_mean_logD": null,
+        "hist_lm_logR": -0.11785727418918568,
+        "is_weekend": 0,
+        "category": "media"
+      },
+      "personal": {
+        "n_events": 0.0,
+        "exposure": 0.0
+      },
+      "expected": {
+        "q25": 1.0647436610260061,
+        "q50": 2.9234192232506753,
+        "q75": 6.480959305707769
+      }
+    }
+  ]
+}

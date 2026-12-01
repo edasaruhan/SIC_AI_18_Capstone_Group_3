@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "model": "weibull_aft",
+  "trained_on": "LSApp",
+  "created": "2026-11-01",
+  "target": "remaining_min",
+  "min_elapsed_min": 5,
+  "landmarks_min": [
+    5,
+    10,
+    15,
+    20,
+    30
+  ],
+  "session_rules": {
+    "merge_gap_s": 30,
+    "utc_offset_h": -5
+  },
+  "feature_spec": [
+    {
+      "name": "log_elapsed_min",
+      "type": "numeric",
+      "mean": 1.8440134076619057,
+      "std": 0.42891695966179944,
+      "fill": null,
+      "definition": "ln(minutes the current app session has lasted)"
+    },
+    {
+      "name": "hour_sin",
+      "type": "numeric",
+      "mean": -0.18041465939782572,
+      "std": 0.6708628012628568,
+      "fill": null,
+      "definition": "sin(2*pi*local_hour/24) at the prediction moment, local_hour fractional"
+    },
+    {
+      "name": "hour_cos",
+      "type": "numeric",
+      "mean": -0.06814685028260445,
+      "std": 0.716118904527536,
+      "fill": null,
+      "definition": "cos(2*pi*local_hour/24) at the prediction moment, local_hour fractional"
+    },
+    {
+      "name": "log_use_today_min",
+      "type": "numeric",
+      "mean": 4.035615782767637,
+      "std": 1.3482871696026484,
+      "fill": null,
+      "definition": "ln(1 + minutes of earlier app sessions today, counting only time before this session started (an earlier session still open at that point contributes its minutes so far))"
+    },
+    {
+      "name": "log_gap_prev_min",
+      "type": "numeric",
+      "mean": 1.0505026022626234,
+      "std": 1.3412320837677376,
+      "fill": 1.0505026022626234,
+      "definition": "ln(1 + minutes since the user's previous app session ended)"
+    },
+    {
+      "name": "hist_log_n",
+      "type": "numeric",
+      "mean": 6.668538493443325,
+      "std": 1.5596681589154544,
+      "fill": null,
+      "definition": "ln(1 + number of the user's earlier app sessions)"
+    },
+    {
+      "name": "hist_app_mean_logD",
+      "type": "numeric",
+      "mean": 4.01497029439768,
+      "std": 0.7846928563246356,
+      "fill": 4.01497029439768,
+      "definition": "mean ln(1 + duration_s) over the user's earlier completed (seen to end) sessions of the same app"
+    },
+    {
+      "name": "hist_lm_logR",
+      "type": "numeric",
+      "mean": 0.6702405876822155,
+      "std": 0.7382001325995622,
+      "fill": 0.6702405876822155,
+      "definition": "mean ln(remaining minutes) over the user's earlier completed sessions that reached this elapsed landmark and had ended before the prediction moment"
+    },
+    {
+      "name": "is_weekend",
+      "type": "binary",
+      "definition": "1 if the local day at the prediction moment is Saturday or Sunday"
+    },
+    {
+      "name": "category",
+      "type": "one_hot",
+      "prefix": "cat_",
+      "levels": [
+        "social",
+        "messaging",
+        "calls",
+        "browser_search",
+        "email",
+        "media",
+        "rewards",
+        "games",
+        "shopping_finance"
+      ],
+      "reference": "utility",
+      "mapping": "shared/app_categories.json"
+    }
+  ],
+  "lambda_coef": {
+    "intercept": 1.3264732660653622,
+    "log_elapsed_min": 0.1444554534233941,
+    "hour_sin": 0.00723193326777177,
+    "hour_cos": 0.05373336558426873,
+    "log_use_today_min": 0.014503657308797716,
+    "log_gap_prev_min": 0.014120173291042057,
+    "hist_log_n": 0.010697515056048877,
+    "hist_app_mean_logD": 0.21041397105382884,
+    "hist_lm_logR": 0.2115824086714413,
+    "is_weekend": 0.017662564721947008,
+    "cat_social": 0.11626505419025401,
+    "cat_messaging": 0.014493915198827421,
+    "cat_calls": -0.12379580682981116,
+    "cat_browser_search": -0.13130099562040948,
+    "cat_email": -0.4020274329494777,
+    "cat_media": -0.07791481994635782,
+    "cat_rewards": 0.6674545150243214,
+    "cat_games": 0.3540263087446369,
+    "cat_shopping_finance": -0.08566366009761936
+  },
+  "rho_log": -0.13850084007811053,
+  "personal": {
+    "type": "gamma_frailty",
+    "prior_shape": 31.95679676299951,
+    "update_landmark_min": 5,
+    "update": "when a session that reached update_landmark_min is over (or the phone stops seeing it), R = its total minutes - update_landmark_min, lambda = the value computed at that landmark; exposure += (R / lambda)^rho; n_events += 1 if it was seen to end, else 0"
+  },
+  "prediction": "z = (x - mean) / std after fill for numeric; lambda = exp(intercept + sum(coef * z)); rho = exp(rho_log); theta = (prior_shape + n_events) / (prior_shape + exposure); r_q = lambda * (-ln(1 - q) / theta)^(1/rho)"
+}

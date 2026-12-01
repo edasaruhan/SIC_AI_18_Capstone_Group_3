@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand blue (Samsung-style); the launcher icon, the sleep-rings card and the widget sit on it. -->
+    <color name="brand">#1428A0</color>
+    <color name="ic_launcher_background">#1428A0</color>
+    <color name="window_background">#F2F2F7</color>
+</resources>
